@@ -84,6 +84,43 @@ A result worth continuing on: primary F1 clearly above both controls on at
 least one coherent subgroup (e.g. aerobic heterotrophs). A flat result across
 all taxa that matches the controls means stop.
 
+### What the 614 are, and what they are not
+
+They are the answer key, not a sample of microbial diversity. Every one of
+them is an organism somebody has **already** succeeded in growing on a
+defined medium, which is the easy end of the problem by construction. The
+taxonomic skew is severe: **Pseudomonadota alone is 49.3%**, the top three
+phyla are **74.8%** and the top four **81.4%**, out of 25 phyla represented.
+(The often-quoted 88% is the figure for all 29,949 MediaDive-linked strains,
+where the top three are 86.1%. The qualifying 614 are skewed differently, not
+less: Thermodesulfobacteriota is 17.1% and Methanobacteriota 8.3% of them,
+far above their share of the full set, because defined media are the norm for
+anaerobic and chemolithotrophic specialists.)
+
+So performance on the 614 is an **upper bound** on performance for the
+organisms this method exists for — uncultured taxa, often from phyla with no
+cultured representative at all. Any headline number is read in that
+direction, and never as an estimate of how the pipeline would do on a fresh
+MAG from a sediment.
+
+### Performance against phylogenetic distance is a headline result
+
+Not one breakdown among several. For each test taxon we have the distance to
+the nearest taxon with a known medium, and the curve of performance against
+that distance is reported as a primary figure:
+
+- **flat** — the method extrapolates, and the benchmark says something about
+  the target population;
+- **steeply falling** — the method is in practice measuring phylogenetic
+  proximity, and a good average score is an artefact of how many test taxa
+  happen to sit near a cultured relative.
+
+That distinction decides whether the benchmark says anything about the target
+population at all, which makes it more informative than the aggregate F1 it
+would otherwise be reported beneath. It is also the axis on which the
+phylogenetic-neighbour control is most likely to win, and that outcome is a
+result worth publishing.
+
 ## Steps
 
 - [ ] **1. Dataset.** Pull strain→medium links from BacDive, recipes from
