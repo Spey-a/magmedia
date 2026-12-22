@@ -30,7 +30,10 @@ tests/            pytest
 
 ## Conventions
 
-- Python 3.11, `uv` for dependencies. `uv run python ...` to run anything.
+- Python 3.11 in the micromamba environment `magmedia`; the package is
+  installed into it editable with `pip install -e ".[dev]"`. Activate the
+  environment first (`micromamba activate magmedia`), then run `python ...`
+  directly. We do not use `uv`.
 - Every script that touches the network caches to `data/raw/` and is a no-op on
   a second run. API calls are slow and rate-limited; never re-fetch by default.
 - Tabular data: parquet in `interim`/`processed`, CSV only in `results/`.
@@ -76,7 +79,7 @@ so flag it rather than work around it.
 
 ## Working style
 
-- Small commits, one idea each. Run `uv run pytest` before committing.
+- Small commits, one idea each. Run `pytest` before committing.
 - When a result looks good, that is the moment to be suspicious: check the
   negative control and the identifier joins before telling me it worked.
 - If something in PLAN.md turns out to be wrong or impossible, say so and stop.

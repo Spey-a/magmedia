@@ -10,9 +10,13 @@ conventions.
 ## Setup
 
 ```bash
-uv sync --extra dev
-uv run pytest
+micromamba create -n magmedia python=3.11
+micromamba activate magmedia
+pip install -e ".[dev]"
+pytest
 ```
+
+See `docs/setup.md` for the environment in more detail.
 
 CarveMe, gapseq and the LP solver are not pip-installable in one step. Their
 setup is recorded in `docs/setup.md` as it is worked out.
