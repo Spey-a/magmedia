@@ -61,3 +61,4 @@ def test_media_table_matches_the_compositions():
     table = {m["id"] for m in manual_media.media_table()}
     assert table == set(manual_media.MANUAL_MEDIA)
     assert all(m["complex_medium"] == 0 for m in manual_media.media_table())
+
