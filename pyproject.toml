@@ -1,0 +1,26 @@
+[project]
+name = "magmedia"
+version = "0.1.0"
+description = "Predicting cultivation media from metagenome-assembled genomes"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "pandas>=2.2",
+    "pyarrow>=16.0",
+    "cobra>=0.29",
+    "biopython>=1.83",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
