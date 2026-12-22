@@ -103,14 +103,18 @@ all taxa that matches the controls means stop.
       of the result rather than a confound.
 - [ ] **4. Reconstruct.** CarveMe and gapseq, both, on the degraded genomes.
       The difference between the two tools is probably larger than anything we
-      add; measure it before adding anything.
+      add; measure it before adding anything. Trophic class is called from the
+      genome here, and the exchange reactions are set from it — see "The
+      medium is not the whole growth environment".
 - [ ] **5. Predict.** Minimal-medium computation plus auxotrophy prediction.
       Map predicted compounds onto the MediaDive ingredient vocabulary — this
       mapping is a real piece of work, not a lookup, and it needs its own tests.
 - [ ] **6. Freeze.** Write predictions with a timestamp. Only then look at
       recipes.
 - [ ] **7. Evaluate.** Metrics plus both controls, broken down by completeness,
-      by phylum, and by oxygen requirement.
+      by phylum, and by oxygen requirement. Taxa whose trophic class could not
+      be called from the genome are reported as their own group, never folded
+      into the headline number.
 
 ## Decisions
 
@@ -150,9 +154,40 @@ are DSMZ cyanobacteria media. Read from the DSMZ PDFs by hand:
 | 1732 | Z Medium for Cyanobacteria | defined | 3 |
 
 Five defined, one complex, so 12 strains are recoverable here and 2 are not.
-Note that BA- and ASN3- carry no nitrogen source at all: they are for
-diazotrophs, and a minimal-medium prediction that insists on one will be
-wrong about them for a reason that is not a modelling failure.
+BA- and ASN3- carry no nitrogen source at all — they are for diazotrophs —
+which is the case that produced the decision below.
+
+**The medium is not the whole growth environment (2026-12-22).** A
+minimal-medium computation assumes the recipe delivers everything the
+organism consumes. For a large part of our taxa it does not:
+
+- **diazotrophs** take nitrogen from the gas phase, so the recipe has no
+  nitrogen source (DSMZ media BA-, ASN3-);
+- **autotrophs** take carbon from CO₂, so the recipe has no carbon source;
+- **phototrophs** take energy from light, which appears in no recipe;
+- **anaerobes** grow under a redox potential and a gas phase that are part of
+  the condition and are not written in the composition.
+
+In each case the recipe is missing something the organism certainly consumes,
+and a model that treats the recipe as the complete input will report a
+spurious auxotrophy or fail to grow at all. The absence is biology, not a gap
+in the data, and it must not be scored as a prediction error.
+
+The consequence: **exchange reactions are set per trophic class before the
+minimal medium is computed**, opening N₂, CO₂, light and the appropriate
+electron acceptors for the classes that use them.
+
+**That classification comes from the genome** — nitrogenase genes, carbon
+fixation pathways, photosystems, hydrogenases — and never from a published
+phenotype table about the test taxon, which rule 1 forbids. This is a real
+piece of work and belongs with step 4, not bolted on at step 5.
+
+**Taxa whose trophic class cannot be called from the genome are reported as
+their own group in step 7**, not folded into the headline number. An organism
+we could not classify has had its exchange reactions set wrongly by
+definition, and averaging those in would understate the pipeline on the taxa
+it did classify, while hiding how often classification fails. Both numbers
+are findings; mixing them produces neither.
 
 ## Open questions
 
@@ -171,5 +206,9 @@ wrong about them for a reason that is not a modelling failure.
   rather than building?~~ **Answered 2026-12-22: no.** See "Prior art" above.
   Build it. The nearest resources are 16S→medium-category, not
   genome→ingredient.
-- Anaerobes: the medium often encodes redox and gas phase, which no metabolic
-  model captures. Possibly a separate subgroup with its own metric.
+- ~~Anaerobes: the medium often encodes redox and gas phase, which no
+  metabolic model captures.~~ **Answered 2026-12-22**, and generalised: see
+  "The medium is not the whole growth environment" above. Anaerobes are one
+  trophic class among several whose growth condition is not fully written in
+  the recipe; they are handled by setting exchange reactions per class rather
+  than by a separate metric.
