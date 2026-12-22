@@ -36,7 +36,11 @@ tests/            pytest
   directly. We do not use `uv`.
 - Every script that touches the network caches to `data/raw/` and is a no-op on
   a second run. API calls are slow and rate-limited; never re-fetch by default.
-- Tabular data: parquet in `interim`/`processed`, CSV only in `results/`.
+- Tabular data: parquet in `interim`/`processed`, CSV only in `results/`. That
+  rule is about intermediate formats, not about the dataset's provenance:
+  `data/processed/exclusions.csv` is a named exception, CSV because it is a
+  record meant to be read and audited by a person, not a table a later step
+  loads.
 - Genome/taxon identifiers: always GTDB accessions internally. Map NCBI and
   DSMZ identifiers at the edges, never in the middle of the pipeline.
 - Log with `logging`, not `print`, in `src/`. `print` is fine in scripts.
