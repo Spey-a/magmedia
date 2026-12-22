@@ -76,6 +76,13 @@ so flag it rather than work around it.
    and broken down by that distance. A number without it is not interpretable
    — on the nearest published benchmark, random splits inflated accuracy by
    about 20 points over genus-aware ones.
+7. **Every extraction asserts it found something.** Any step that pulls a
+   field out of a source must either assert a non-zero count or write down
+   why zero is a valid answer there. A column that quietly comes out empty
+   looks exactly like a field that is genuinely absent, and a guessed field
+   name produces the same silence as real missing data — the genome
+   accessions were empty for all 104,316 strains because the field is called
+   "Genome sequences", not "Genome sequence", and nothing complained.
 
 ## Gotchas
 
