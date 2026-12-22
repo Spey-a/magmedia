@@ -60,7 +60,12 @@ so flag it rather than work around it.
 2. **Predictions are frozen before comparison.** Predictions are written to
    `data/processed/predictions/` with a timestamp. Metric code reads them; it
    never triggers a re-prediction. If a prediction needs changing, it is a new
-   run with a new timestamp, and the old one stays.
+   run with a new timestamp, and the old one stays. The per-taxon exchange
+   configuration is frozen with the prediction and written down beside it: it
+   is set from the genome before the recipe is opened, and not touched
+   afterwards. An exchange configuration adjusted once the match to the
+   recipe is known is the answer key leaking into the input, not a modelling
+   improvement.
 3. **No tuning against the test taxa.** If a parameter is chosen by looking at
    benchmark performance, it is reported as such and the taxon set is split.
 4. **The negative control is mandatory.** Every evaluation reports the same

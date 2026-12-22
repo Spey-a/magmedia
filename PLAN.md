@@ -182,6 +182,15 @@ fixation pathways, photosystems, hydrogenases — and never from a published
 phenotype table about the test taxon, which rule 1 forbids. This is a real
 piece of work and belongs with step 4, not bolted on at step 5.
 
+CarveMe and gapseq each carry their own default assumptions about gas
+exchange in the media they ship with, and those defaults are not the same as
+each other. Our classification **replaces them explicitly** rather than
+being layered on top of whatever each tool happens to assume; otherwise the
+configuration that actually ran is unknown, and a difference between the two
+tools cannot be told apart from a difference between their defaults. The
+resolved configuration is written down per taxon and frozen with the
+prediction — see rule 2 in CLAUDE.md.
+
 **Taxa whose trophic class cannot be called from the genome are reported as
 their own group in step 7**, not folded into the headline number. An organism
 we could not classify has had its exchange reactions set wrongly by
