@@ -1,0 +1,101 @@
+{
+ "count": 1,
+ "next": null,
+ "previous": null,
+ "results": {
+  "100": {
+   "General": {
+    "@ref": 5523,
+    "BacDive-ID": 100,
+    "DSM-Number": 14760,
+    "keywords": [
+     "genome sequence",
+     "16S sequence",
+     "Bacteria",
+     "anaerobe"
+    ],
+    "description": "Phascolarctobacterium faecium QUM 3679 is an anaerobe bacterium that was isolated from koala faeces.",
+    "NCBI tax id": [
+     {
+      "NCBI tax id": 33025,
+      "Matching level": "species"
+     },
+     {
+      "NCBI tax id": 1122957,
+      "Matching level": "strain"
+     }
+    ],
+    "strain history": {
+     "@ref": 5523,
+     "history": "DSMZ <- R. Osawa, Kobe University, Graduate School of Science and Technology, Kobe, Japan; ACM 3679 <- ACM <- R. Osawa, Veterinary Service and Research, Brisbane, Australia {1992}"
+    },
+    "doi": "10.13145/bacdive100.20261215.12"
+   },
+   "Name and taxonomic classification": {
+    "LPSN": {
+     "@ref": 20215,
+     "description": "domain/bacteria",
+     "keyword": "phylum/bacillota",
+     "domain": "Bacteria",
+     "phylum": "Bacillota",
+     "class": "Negativicutes",
+     "order": "Acidaminococcales",
+     "family": "Acidaminococcaceae",
+     "genus": "Phascolarctobacterium",
+     "species": "Phascolarctobacterium faecium",
+     "full scientific name": "<I>Phascolarctobacterium</I> <I>faecium</I> Del Dot et al. 1994"
+    },
+    "@ref": 5523,
+    "domain": "Bacteria",
+    "phylum": "Bacillota",
+    "class": "Negativicutes",
+    "order": "Acidaminococcales",
+    "family": "Acidaminococcaceae",
+    "genus": "Phascolarctobacterium",
+    "species": "Phascolarctobacterium faecium",
+    "full scientific name": "<I>Phascolarctobacterium</I> <I>faecium</I> Del Dot et al. 1994",
+    "strain designation": "QUM 3679",
+    "type strain": "yes"
+   },
+   "Culture and growth conditions": {
+    "culture medium": {
+     "@ref": 5523,
+     "name": "PY + X MEDIUM (N2/CO2) (DSMZ Medium 104c)",
+     "growth": "yes",
+     "link": "https://mediadive.dsmz.de/medium/104c",
+     "composition": "Name: PY + X MEDIUM (N2/CO2) (DSMZ Medium 104c; with strain-specific modifications)\nComposition:\nYeast extract 10.0 g/l\nDisodium succinate 8.0 g/l\nTrypticase peptone 5.0 g/l\nMeat peptone 5.0 g/l\nNa2CO3 1.0 g/l\nL-Cysteine HCl x H2O 0.5 g/l\nNaHCO3 0.4 g/l\nNaCl 0.08 g/l\nKH2PO4 0.04 g/l\nK2HPO4 0.04 g/l\nMgSO4 x 7 H2O 0.02 g/l\nCaCl2 x 2 H2O 0.01 g/l\nSodium resazurin 0.0005 g/l\nDistilled water"
+    },
+    "culture temp": {
+     "@ref": 5523,
+     "growth": "positive",
+     "type": "growth",
+     "temperature": "37"
+    }
+   },
+   "Sequence information": {
+    "Genome sequences": {
+     "@ref": 66792,
+     "description": "ASM326927v1 assembly for Phascolarctobacterium faecium DSM 14760",
+     "assembly level": "scaffold",
+     "INSDC accession": "GCA_003269275",
+     "BV-BRC accession": "1122957.3",
+     "IMG accession": "2756170237",
+     "NCBI tax ID": 1122957,
+     "score": 69.77
+    },
+    "16S sequences": {
+     "@ref": 5523,
+     "description": "P.faecium (ACM3679) gene for 16S rRNA",
+     "accession": "X72865",
+     "length": 1511,
+     "database": "nuccore",
+     "NCBI tax ID": 33025
+    },
+    "GC content": {
+     "@ref": 5523,
+     "GC-content": "41-42"
+    }
+   }
+  }
+ }
+}

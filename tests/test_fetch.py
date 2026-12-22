@@ -100,3 +100,20 @@ def test_failed_fetch_leaves_no_partial_cache_entry(tmp_path, fake_http, timelin
         session.get_json("https://example.invalid/x", key="x")
 
     assert list(tmp_path.glob("**/*.json.gz")) == []
+
+
+def test_missing_ok_turns_404_into_none_and_caches_it(tmp_path, fake_http, timeline):
+    session = make_session(tmp_path, fake_http, timeline, min_interval=0)
+    fake_http.queue(FakeResponse(status_code=404))
+
+    assert session.get_json("https://example.invalid/x", key="x", missing_ok=True) is None
+    assert session.get_json("https://example.invalid/x", key="x", missing_ok=True) is None
+    assert len(fake_http.calls) == 1, "an absence must be cached like any other answer"
+
+
+def test_missing_ok_does_not_swallow_other_errors(tmp_path, fake_http, timeline):
+    session = make_session(tmp_path, fake_http, timeline, min_interval=0)
+    fake_http.queue(FakeResponse(status_code=403))
+
+    with pytest.raises(FetchError, match="HTTP 403"):
+        session.get_json("https://example.invalid/x", key="x", missing_ok=True)

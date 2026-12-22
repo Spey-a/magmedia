@@ -49,7 +49,7 @@ def fetch_bacdive(session: CachedSession, start: int, stop: int) -> pd.DataFrame
     return pd.DataFrame(rows)
 
 
-def fetch_mediadive(session: CachedSession, medium_ids: list[int]) -> tuple[pd.DataFrame, ...]:
+def fetch_mediadive(session: CachedSession, medium_ids: list[str]) -> tuple:
     client = MediaDiveClient(session)
 
     media = pd.DataFrame(client.list_media())
@@ -61,18 +61,31 @@ def fetch_mediadive(session: CachedSession, medium_ids: list[int]) -> tuple[pd.D
     print(f"  {len(ingredients)} ingredients in MediaDive")
 
     comp_rows: list[dict] = []
+    without: list[str] = []
     for n, medium_id in enumerate(medium_ids, start=1):
-        for item in client.medium_composition(medium_id):
+        items = client.medium_composition(medium_id)
+        if items is None:
+            without.append(medium_id)
+            continue
+        for item in items:
             comp_rows.append({"medium_id": medium_id, **item})
         if n % 250 == 0:
             print(f"  ... compositions for {n}/{len(medium_ids)} media")
     composition = pd.DataFrame(comp_rows)
-    print(f"  {len(composition)} composition rows for {len(medium_ids)} media")
+    print(
+        f"  {len(composition)} composition rows for "
+        f"{len(medium_ids) - len(without)} media; {len(without)} media have none"
+    )
 
-    return media, ingredients, composition
+    return media, ingredients, composition, without
 
 
-def report(strain_media: pd.DataFrame, media: pd.DataFrame, composition: pd.DataFrame) -> None:
+def report(
+    strain_media: pd.DataFrame,
+    media: pd.DataFrame,
+    composition: pd.DataFrame,
+    no_composition: list[str],
+) -> None:
     linked = strain_media[strain_media["mediadive_id"].notna()]
     print("\n" + "=" * 68)
     print("STEP 1 COUNTS -- nothing filtered; these decide step 2")
@@ -85,6 +98,9 @@ def report(strain_media: pd.DataFrame, media: pd.DataFrame, composition: pd.Data
     print(f"unique media named (any)        {strain_media['medium_name'].nunique():>8,}")
     print(f"unique MediaDive media used     {linked['mediadive_id'].nunique():>8,}")
     print(f"media with a composition pulled {composition['medium_id'].nunique() if len(composition) else 0:>8,}")
+    print(f"media MediaDive has no composition for {len(no_composition):>3,}")
+    pairs_without = len(linked[linked["mediadive_id"].isin(set(no_composition))])
+    print(f"strain-medium pairs affected by that {pairs_without:>7,}")
 
     if len(media) and "complex_medium" in media:
         used = set(linked["mediadive_id"].dropna().astype(str))
@@ -119,7 +135,7 @@ def main() -> int:
         # Ids stay text: "1" and "1a" are different media.
         medium_ids = sorted({str(v) for v in strain_media["mediadive_id"].dropna().unique()})
         print(f"MediaDive: {len(medium_ids)} media referenced by BacDive strains")
-        media, ingredients, composition = fetch_mediadive(session, medium_ids)
+        media, ingredients, composition, no_composition = fetch_mediadive(session, medium_ids)
     except FetchError as exc:
         print(f"\nABORTED: {exc}")
         return 1
@@ -129,7 +145,7 @@ def main() -> int:
     ingredients.to_parquet(INTERIM / "mediadive_ingredients.parquet", index=False)
     composition.to_parquet(INTERIM / "mediadive_composition.parquet", index=False)
 
-    report(strain_media, media, composition)
+    report(strain_media, media, composition, no_composition)
     print(
         f"\nnetwork requests {session.requests_made:,}, cache hits {session.cache_hits:,}"
         f"\nwrote four tables to {INTERIM}"

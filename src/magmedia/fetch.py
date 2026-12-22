@@ -63,8 +63,14 @@ class CachedSession:
     def is_cached(self, key: str) -> bool:
         return self.cache_path(key).exists()
 
-    def get_json(self, url: str, key: str, params: dict | None = None) -> Any:
-        """Return the JSON at *url*, reading from or writing to cache entry *key*."""
+    def get_json(
+        self, url: str, key: str, params: dict | None = None, missing_ok: bool = False
+    ) -> Any:
+        """Return the JSON at *url*, reading from or writing to cache entry *key*.
+
+        With *missing_ok*, an HTTP 404 yields None and that absence is cached,
+        for resources the API genuinely does not hold.
+        """
         path = self.cache_path(key)
         if path.exists():
             self.cache_hits += 1
@@ -72,7 +78,7 @@ class CachedSession:
             with gzip.open(path, "rt", encoding="utf-8") as fh:
                 return json.load(fh)
 
-        payload = self._get_with_retries(url, params)
+        payload = self._get_with_retries(url, params, missing_ok=missing_ok)
 
         path.parent.mkdir(parents=True, exist_ok=True)
         tmp = path.with_name(path.name + ".tmp")
@@ -90,7 +96,7 @@ class CachedSession:
                 self.sleep(self.min_interval - elapsed)
         self._last_request = self.clock()
 
-    def _get_with_retries(self, url: str, params: dict | None) -> Any:
+    def _get_with_retries(self, url: str, params: dict | None, missing_ok: bool = False) -> Any:
         last: str = "no attempt made"
         for attempt in range(1, self.max_retries + 1):
             self._throttle()
@@ -110,6 +116,9 @@ class CachedSession:
                         attempt,
                         self.max_retries,
                     )
+                elif missing_ok and response.status_code == 404:
+                    log.info("%s: not held by the API (404)", url)
+                    return None
                 elif not response.ok:
                     raise FetchError(f"{url} returned HTTP {response.status_code}; not retrying")
                 else:

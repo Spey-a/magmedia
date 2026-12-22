@@ -63,3 +63,18 @@ def test_composition_and_recipe_are_different_endpoints(tmp_path, fake_http, tim
 
     assert fake_http.calls[0].endswith("/medium-composition/1")
     assert fake_http.calls[1].endswith("/medium/1")
+
+
+def test_a_medium_without_a_composition_is_none_not_an_error(tmp_path, fake_http, timeline):
+    """MediaDive 404s the composition of media it does hold, e.g. 115a."""
+    api = client(tmp_path, fake_http, timeline)
+    fake_http.queue(FakeResponse(status_code=404))
+
+    assert api.medium_composition("115a") is None
+
+
+def test_an_empty_composition_is_distinct_from_a_missing_one(tmp_path, fake_http, timeline):
+    api = client(tmp_path, fake_http, timeline)
+    fake_http.queue(FakeResponse({"status": 200, "count": 0, "data": []}))
+
+    assert api.medium_composition("1") == []

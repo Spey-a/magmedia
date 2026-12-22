@@ -99,3 +99,8 @@ def mediadive_wrongcall() -> dict:
 @pytest.fixture
 def connection_error() -> Exception:
     return requests.ConnectionError("boom")
+
+
+@pytest.fixture
+def bacdive_with_sequences() -> dict:
+    return load("bacdive_with_sequences.json")

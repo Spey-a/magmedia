@@ -6,6 +6,7 @@ import pytest
 
 from magmedia.bacdive import (
     MAX_IDS_PER_CALL,
+    accessions,
     BacDiveClient,
     mediadive_id,
     strain_media_rows,
@@ -108,3 +109,20 @@ def test_nothing_is_filtered_out(bacdive_batch):
     assert any(r["medium_name"] and r["mediadive_id"] is None for r in rows), (
         "media hosted elsewhere must be kept for step 2 to count them"
     )
+
+
+def test_accessions_use_bacdives_own_field_names(bacdive_with_sequences):
+    """"Genome sequences" is plural and its id field is "INSDC accession"."""
+    record = next(iter(bacdive_with_sequences["results"].values()))
+    found = accessions(record)
+    assert found["genome_accessions"], "genome accession not picked up"
+    assert found["accessions_16s"], "16S accession not picked up"
+    assert all(a.startswith(("GCA_", "GCF_")) for a in found["genome_accessions"])
+
+
+def test_accessions_are_empty_when_absent():
+    assert accessions({}) == {"genome_accessions": [], "accessions_16s": []}
+    assert accessions({"Sequence information": {}}) == {
+        "genome_accessions": [],
+        "accessions_16s": [],
+    }

@@ -112,12 +112,15 @@ def accessions(record: dict) -> dict:
     if not isinstance(block, dict):
         block = {}
     genomes, rrna = [], []
-    for entry in _as_list(block.get("Genome sequence") or block.get("genome sequence")):
-        value = entry.get("accession") or entry.get("Accession")
+    # BacDive spells these "Genome sequences" and "16S sequences", and the
+    # genome entry carries "INSDC accession" where the 16S entry carries
+    # "accession".
+    for entry in _as_list(block.get("Genome sequences")):
+        value = entry.get("INSDC accession") or entry.get("accession")
         if value:
             genomes.append(str(value))
-    for entry in _as_list(block.get("16S sequences") or block.get("16S sequence")):
-        value = entry.get("accession") or entry.get("Accession")
+    for entry in _as_list(block.get("16S sequences")):
+        value = entry.get("accession") or entry.get("INSDC accession")
         if value:
             rrna.append(str(value))
     return {"genome_accessions": genomes, "accessions_16s": rrna}

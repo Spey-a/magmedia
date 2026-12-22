@@ -40,8 +40,12 @@ class MediaDiveClient:
         self.session = session
         self.base_url = base_url.rstrip("/")
 
-    def _get(self, path: str, key: str) -> Any:
-        payload = self.session.get_json(f"{self.base_url}/{path}", key=key)
+    def _get(self, path: str, key: str, missing_ok: bool = False) -> Any:
+        payload = self.session.get_json(
+            f"{self.base_url}/{path}", key=key, missing_ok=missing_ok
+        )
+        if payload is None and missing_ok:
+            return None
         return _unwrap(payload, context=path)
 
     def list_media(self) -> list[dict]:
@@ -56,14 +60,19 @@ class MediaDiveClient:
         """The weigh-out recipe: solutions and steps. Not what we model on."""
         return self._get(f"medium/{medium_id}", key=f"mediadive/medium/{medium_id}") or {}
 
-    def medium_composition(self, medium_id: str) -> list[dict]:
-        """The flattened molecular composition: compound, g/l, mmol/l, optional."""
-        return (
-            self._get(
-                f"medium-composition/{medium_id}",
-                key=f"mediadive/medium_composition/{medium_id}",
-            )
-            or []
+    def medium_composition(self, medium_id: str) -> list[dict] | None:
+        """The flattened molecular composition: compound, g/l, mmol/l, optional.
+
+        None means MediaDive holds the medium but no composition for it. It
+        answers 404 "Medium does not exist" in that case, which is about the
+        composition and not about the medium: medium 115a is listed by
+        ``/media`` and served by ``/medium/115a``, yet has no composition.
+        That absence is data for step 2, not a fetch failure.
+        """
+        return self._get(
+            f"medium-composition/{medium_id}",
+            key=f"mediadive/medium_composition/{medium_id}",
+            missing_ok=True,
         )
 
     def medium_strains(self, medium_id: str) -> list[dict]:
