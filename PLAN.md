@@ -235,6 +235,38 @@ definition, and averaging those in would understate the pipeline on the taxa
 it did classify, while hiding how often classification fails. Both numbers
 are findings; mixing them produces neither.
 
+**Semi-defined media are excluded (2026-12-22).** A medium MediaDive flags
+non-complex but whose composition still carries an ingredient of undefined
+makeup — in practice yeast extract or Trypticase peptone — is excluded rather
+than included with the undefined component masked. With 574 strains
+qualifying without them, there is no reason to carry the masking assumption,
+and every number it touches, through the whole benchmark for the sake of a
+few dozen more.
+
+Seven media are affected: 29 (Pfennig's Medium II), 141 (Methanogenium,
+H₂/CO₂), 390 (Pyrobaculum), 718 (Petrotoga), 927 (Halorhabdus utahensis),
+1374 (Ignavibacteria) and 1469 (Thermochromatium/Allochromatium).
+
+**What the decision costs, so it can be revisited: 41 strains**, and the loss
+is not spread evenly — that is the part worth watching:
+
+| phylum | strains lost | left in the qualified set |
+|---|---:|---:|
+| Methanobacteriota | 26 | 25 |
+| Chlorobiota | 6 | **0** |
+| Thermoproteota | 4 | 4 |
+| Thermotogota | 3 | 1 |
+| Bacillota | 1 | 40 |
+| Pseudomonadota | 1 | 302 |
+
+It removes **half the methanogens** and **every green sulfur bacterium**.
+Those are anaerobic chemolithotrophs and anaerobic phototrophs — exactly the
+trophic classes whose exchange configuration step 4 has to get right, and
+exactly where the benchmark would be most informative. If the defined set
+turns out to be skewed in a way that matters, this is the first decision to
+reopen, and masking yeast extract in those seven recipes is the cheapest way
+to buy back coverage. It is recorded as a decision, not a law.
+
 ## Open questions
 
 - ~~Should the primary metric be computed against the **intersection** of the
@@ -246,8 +278,8 @@ are findings; mixing them produces neither.
   non-complex medium. Hit-if-it-matches-any stays, since that costs nothing
   and is right whenever a strain does have several.
 
-- Semi-defined media: include with the undefined components masked, or exclude?
-  Decide at step 2 with the numbers in hand, write the decision here.
+- ~~Semi-defined media: include with the undefined components masked, or
+  exclude?~~ **Excluded, 2026-12-22.** See the decision below.
 - ~~Is there an existing MAG→medium benchmark we should be comparing against
   rather than building?~~ **Answered 2026-12-22: no.** See "Prior art" above.
   Build it. The nearest resources are 16S→medium-category, not

@@ -1,0 +1,575 @@
+bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_heterotroph,undetermined
+66,Pseudomonadota,,False,False,False,False,False,True
+65,Pseudomonadota,microaerophile,False,False,False,False,False,True
+64,Pseudomonadota,,False,False,False,False,False,True
+33,Pseudomonadota,,False,False,False,False,False,True
+30,Pseudomonadota,,False,False,False,False,False,True
+129,Pseudomonadota,,False,False,False,False,False,True
+128,Pseudomonadota,,False,False,False,False,False,True
+127,Pseudomonadota,,False,False,False,False,False,True
+126,Pseudomonadota,,False,False,False,False,False,True
+125,Pseudomonadota,,False,False,False,False,False,True
+121,Pseudomonadota,,False,False,False,False,False,True
+119,Pseudomonadota,,False,False,False,False,False,True
+118,Pseudomonadota,,False,False,False,False,False,True
+116,Pseudomonadota,,False,False,False,False,False,True
+114,Pseudomonadota,,False,False,False,False,False,True
+111,Pseudomonadota,,False,False,False,False,False,True
+391,Pseudomonadota,,False,False,False,False,False,True
+352,Pseudomonadota,,False,False,False,False,False,True
+348,Pseudomonadota,aerobe; anaerobe; facultative anaerobe; obligate aerobe,False,False,False,True,True,False
+346,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+344,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+341,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+340,Pseudomonadota,,False,False,False,False,False,True
+339,Pseudomonadota,,False,False,False,False,False,True
+309,Pseudomonadota,obligate aerobe,False,False,False,False,True,False
+436,Bacillota,,False,False,False,False,False,True
+525,Aquificota,microaerophile,False,True,False,False,False,False
+519,Aquificota,,False,True,False,False,False,False
+518,Aquificota,,False,True,False,False,False,False
+517,Aquificota,,False,True,False,False,False,False
+514,Aquificota,,False,True,False,False,False,False
+513,Aquificota,,False,True,False,False,False,False
+512,Aquificota,aerobe,False,True,False,False,False,False
+511,Aquificota,,False,True,False,False,False,False
+510,Aquificota,aerobe,False,True,False,False,False,False
+509,Aquificota,anaerobe,False,True,False,True,False,False
+508,Aquificota,,False,True,False,False,False,False
+782,Bacillota,facultative anaerobe,False,False,False,False,False,True
+1283,Bacillota,,False,False,True,False,False,False
+1229,Bacillota,anaerobe,False,False,False,True,False,False
+1370,Bacillota,aerobe,False,False,True,False,True,False
+1576,Pseudomonadota,,False,False,True,False,False,False
+1676,Pseudomonadota,,False,False,False,False,False,True
+1667,Pseudomonadota,,False,False,True,False,False,False
+1665,Pseudomonadota,,False,False,True,False,False,False
+1658,Pseudomonadota,,False,False,False,False,False,True
+1657,Pseudomonadota,,False,False,False,False,False,True
+1656,Pseudomonadota,aerobe,False,False,False,False,True,False
+1652,Pseudomonadota,,False,False,True,False,False,False
+1797,Pseudomonadota,,False,False,False,False,False,True
+1795,Pseudomonadota,,False,False,False,False,False,True
+1794,Pseudomonadota,,False,False,False,False,False,True
+2000,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+2038,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+2036,Pseudomonadota,,False,False,False,False,False,True
+2008,Pseudomonadota,,False,False,False,False,False,True
+2232,Pseudomonadota,anaerobe; facultative anaerobe,False,False,False,True,False,False
+2224,Pseudomonadota,anaerobe,False,False,False,True,False,False
+2223,Pseudomonadota,anaerobe,False,False,False,True,False,False
+2339,Pseudomonadota,aerobe,False,False,False,False,True,False
+2495,Chrysiogenota,anaerobe,False,False,False,True,False,False
+2753,Bacillota,anaerobe,False,False,False,True,False,False
+2743,Bacillota,anaerobe,False,False,False,True,False,False
+2888,Pseudomonadota,obligate aerobe,False,False,False,False,True,False
+2845,Bacillota,anaerobe,False,False,False,True,False,False
+2981,Pseudomonadota,obligate aerobe,False,False,False,False,True,False
+2971,Pseudomonadota,obligate aerobe,False,False,False,False,True,False
+2970,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+2968,Pseudomonadota,aerobe,False,False,False,False,True,False
+2967,Pseudomonadota,,False,False,False,False,False,True
+2965,Pseudomonadota,aerobe,False,False,False,False,True,False
+2963,Pseudomonadota,,False,False,False,False,False,True
+2940,Pseudomonadota,,False,False,False,False,False,True
+2906,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+3028,Pseudomonadota,,False,False,False,False,False,True
+3008,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+3697,Pseudomonadota,,False,False,True,False,False,False
+3670,Pseudomonadota,,False,False,True,False,False,False
+3610,Pseudomonadota,,False,False,True,False,False,False
+3772,Bacteroidota,anaerobe,False,False,False,True,False,False
+3757,Pseudomonadota,aerobe; anaerobe; microaerophile,False,False,False,True,True,False
+3755,Pseudomonadota,anaerobe; microaerophile,False,False,False,True,False,False
+3846,Deferribacterota,anaerobe,False,False,False,True,False,False
+3840,Deferribacterota,anaerobe,False,False,False,True,False,False
+3838,Deferribacterota,anaerobe,False,False,False,True,False,False
+3995,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3994,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3993,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3991,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3985,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3981,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3978,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3977,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3970,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3969,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3968,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3966,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3965,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3963,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3956,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3955,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3954,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3952,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3950,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3949,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3948,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3947,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+3946,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4083,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4062,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4042,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4040,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4039,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4030,Thermodesulfobacteriota,anaerobe; obligate anaerobe,False,False,False,True,False,False
+4028,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4021,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4020,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4019,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4017,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4015,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4014,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4013,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4166,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4153,Thermodesulfobacteriota,anaerobe; obligate anaerobe,False,False,False,True,False,False
+4150,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4149,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4147,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4146,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4142,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4140,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4139,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4134,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4133,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4129,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4127,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4126,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4124,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4122,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4119,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4103,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4300,Pseudomonadota,aerobe,False,False,False,False,True,False
+4297,Pseudomonadota,,False,False,True,False,False,False
+4296,Pseudomonadota,,False,False,True,False,False,False
+4295,Pseudomonadota,anaerobe,False,False,False,True,False,False
+4293,Pseudomonadota,,False,False,True,False,False,False
+4291,Pseudomonadota,,False,False,True,False,False,False
+4289,Pseudomonadota,,False,False,True,False,False,False
+4286,Pseudomonadota,,False,False,True,False,False,False
+4285,Pseudomonadota,anaerobe,False,False,False,True,False,False
+4281,Pseudomonadota,anaerobe,False,False,False,True,False,False
+4267,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+4234,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4229,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4219,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4218,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4214,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4213,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4211,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4206,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+4304,Pseudomonadota,microaerophile,False,False,False,False,False,True
+4303,Pseudomonadota,,False,False,False,False,False,True
+5451,Bacillota,anaerobe,False,False,False,True,False,False
+5415,Bacillota,anaerobe; obligate anaerobe,False,False,False,True,False,False
+5800,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5798,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5797,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5794,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5792,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5791,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5789,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5784,Fusobacteriota,anaerobe,False,False,False,True,False,False
+5782,Fusobacteriota,anaerobe,False,False,False,True,False,False
+5755,Actinomycetota,,False,False,False,False,False,True
+5807,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5806,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5804,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+5803,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+6092,Pseudomonadota,,False,False,False,False,False,True
+6091,Pseudomonadota,,False,False,False,False,False,True
+6089,Pseudomonadota,,False,False,False,False,False,True
+6185,Pseudomonadota,,False,False,False,False,False,True
+6184,Pseudomonadota,,False,False,False,False,False,True
+6152,Pseudomonadota,facultative anaerobe; microaerophile,False,False,False,False,False,True
+6151,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+6150,Pseudomonadota,,False,False,False,False,False,True
+6149,Pseudomonadota,aerobe,False,False,False,False,True,False
+6148,Pseudomonadota,,False,False,False,False,False,True
+6145,Pseudomonadota,,False,False,False,False,False,True
+6143,Pseudomonadota,anaerobe,False,False,False,True,False,False
+6137,Pseudomonadota,aerobe,False,False,False,False,True,False
+6136,Pseudomonadota,,False,False,False,False,False,True
+6117,Pseudomonadota,anaerobe,False,False,False,True,False,False
+6115,Pseudomonadota,anaerobe; facultative anaerobe,False,False,False,True,False,False
+6114,Pseudomonadota,microaerophile,False,False,False,False,False,True
+6113,Pseudomonadota,anaerobe,False,False,False,True,False,False
+6112,Pseudomonadota,anaerobe,False,False,False,True,False,False
+6361,Bacillota,anaerobe,False,False,False,True,False,False
+6990,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6988,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6987,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6986,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6985,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6984,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6983,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6982,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6981,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6949,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7076,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7053,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7044,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7039,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7003,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7197,Pseudomonadota,aerobe,False,False,False,False,True,False
+7195,Pseudomonadota,aerobe,False,False,False,False,True,False
+7173,Pseudomonadota,aerobe,False,False,False,False,True,False
+7172,Pseudomonadota,,False,False,True,False,False,False
+7170,Pseudomonadota,,False,False,False,False,False,True
+7168,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+7166,Pseudomonadota,aerobe,False,False,False,False,True,False
+7133,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7246,Pseudomonadota,aerobe,False,False,False,False,True,False
+7245,Pseudomonadota,,False,False,False,False,False,True
+7243,Pseudomonadota,aerobe,False,False,False,False,True,False
+7240,Pseudomonadota,aerobe,False,False,False,False,True,False
+7239,Pseudomonadota,aerobe,False,False,False,False,True,False
+7238,Pseudomonadota,aerobe,False,False,False,False,True,False
+7237,Pseudomonadota,aerobe,False,False,False,False,True,False
+7232,Pseudomonadota,,False,False,False,False,False,True
+7219,Pseudomonadota,aerobe,False,False,False,False,True,False
+7216,Pseudomonadota,aerobe,False,False,False,False,True,False
+7212,Pseudomonadota,microaerophile,False,False,False,False,False,True
+7209,Pseudomonadota,,False,False,False,False,False,True
+7206,Pseudomonadota,aerobe,False,False,False,False,True,False
+7205,Pseudomonadota,aerobe,False,False,False,False,True,False
+7587,Actinomycetota,,False,False,False,False,False,True
+7766,Actinomycetota,aerobe; microaerophile,False,False,True,False,True,False
+10169,Pseudomonadota,,False,False,True,False,False,False
+10459,Pseudomonadota,anaerobe,False,False,False,True,False,False
+10430,Pseudomonadota,anaerobe,False,False,False,True,False,False
+10429,Pseudomonadota,anaerobe,False,False,False,True,False,False
+10428,Pseudomonadota,anaerobe,False,False,False,True,False,False
+10424,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+10423,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+10536,Nitrospirota,,False,True,False,False,False,False
+11299,Pseudomonadota,obligate aerobe,False,False,False,False,True,False
+11294,Pseudomonadota,aerobe,False,False,False,False,True,False
+11262,Actinomycetota,aerobe,False,False,True,False,True,False
+11250,Actinomycetota,aerobe,False,False,True,False,True,False
+11222,Actinomycetota,aerobe,False,False,True,False,True,False
+11378,Bacillota,,False,False,False,False,False,True
+11351,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+11301,Verrucomicrobiota,anaerobe,False,False,False,True,False,False
+11665,Bacillota,,False,False,False,False,False,True
+11790,Bacillota,anaerobe,False,False,False,True,False,False
+11786,Bacillota,anaerobe,False,False,False,True,False,False
+11773,Bacillota,anaerobe,False,False,False,True,False,False
+11772,Bacillota,anaerobe,False,False,False,True,False,False
+11771,Bacillota,anaerobe,False,False,False,True,False,False
+11897,Pseudomonadota,aerobe,False,False,True,False,True,False
+11858,Pseudomonadota,,False,False,True,False,False,False
+11850,Bacillota,anaerobe,False,False,False,True,False,False
+11818,Bacillota,anaerobe,False,False,False,True,False,False
+11934,Pseudomonadota,microaerophile,False,False,False,False,False,True
+11933,Pseudomonadota,microaerophile,False,False,False,False,False,True
+11931,Pseudomonadota,aerobe,False,False,False,False,True,False
+11930,Pseudomonadota,microaerophile,False,False,False,False,False,True
+11929,Pseudomonadota,,False,False,False,False,False,True
+11925,Pseudomonadota,,False,False,False,False,False,True
+11923,Pseudomonadota,,False,False,False,False,False,True
+11922,Pseudomonadota,,False,False,False,False,False,True
+11918,Pseudomonadota,,False,False,False,False,False,True
+11917,Pseudomonadota,,False,False,False,False,False,True
+11914,Pseudomonadota,,False,False,False,False,False,True
+11913,Pseudomonadota,microaerophile; obligate aerobe,False,False,False,False,True,False
+11910,Pseudomonadota,obligate aerobe,False,False,True,False,True,False
+11909,Pseudomonadota,microaerophile,False,False,False,False,False,True
+11905,Pseudomonadota,,False,False,False,False,False,True
+11902,Pseudomonadota,,False,False,False,False,False,True
+12739,Pseudomonadota,,False,False,True,False,False,False
+12727,Pseudomonadota,,False,False,True,False,False,False
+12726,Pseudomonadota,,False,False,True,False,False,False
+12724,Pseudomonadota,,False,False,True,False,False,False
+12723,Pseudomonadota,,False,False,True,False,False,False
+12722,Pseudomonadota,,False,False,True,False,False,False
+12720,Pseudomonadota,,False,False,True,False,False,False
+12717,Pseudomonadota,,False,False,True,False,False,False
+12707,Pseudomonadota,,False,False,True,False,False,False
+12810,Pseudomonadota,aerobe,False,False,False,False,True,False
+12966,Pseudomonadota,aerobe,False,False,False,False,True,False
+12954,Pseudomonadota,,False,False,False,False,False,True
+13077,Pseudomonadota,,False,False,False,False,False,True
+13003,Pseudomonadota,aerobe; anaerobe; obligate aerobe,False,False,False,True,True,False
+13148,Pseudomonadota,aerobe; obligate aerobe,False,False,True,False,True,False
+13356,Actinomycetota,obligate aerobe,False,False,False,False,True,False
+13540,Pseudomonadota,,False,False,False,False,False,True
+13695,Pseudomonadota,,False,False,False,False,False,True
+13694,Pseudomonadota,,False,False,False,False,False,True
+13693,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+13746,Pseudomonadota,anaerobe,False,False,False,True,False,False
+13715,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+13711,Pseudomonadota,obligate aerobe,False,False,False,False,True,False
+13899,Pseudomonadota,anaerobe,False,False,False,True,False,False
+13898,Pseudomonadota,anaerobe,False,False,False,True,False,False
+13897,Pseudomonadota,anaerobe,False,False,False,True,False,False
+13894,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+13891,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+13886,Pseudomonadota,aerobe; anaerobe; facultative anaerobe,False,False,False,True,True,False
+13883,Pseudomonadota,anaerobe,False,False,False,True,False,False
+13827,Pseudomonadota,,False,False,False,False,False,True
+13991,Pseudomonadota,,False,False,False,False,False,True
+13988,Pseudomonadota,,False,False,False,False,False,True
+13982,Pseudomonadota,,False,False,False,False,False,True
+13970,Pseudomonadota,,False,False,False,False,False,True
+13935,Pseudomonadota,aerobe,False,False,False,False,True,False
+13934,Pseudomonadota,,False,False,False,False,False,True
+13933,Pseudomonadota,,False,False,False,False,False,True
+13920,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+13918,Pseudomonadota,aerobe; anaerobe; obligate aerobe,False,False,False,True,True,False
+13917,Pseudomonadota,aerobe; anaerobe; obligate aerobe,False,False,False,True,True,False
+13916,Pseudomonadota,aerobe; facultative anaerobe,False,False,False,False,True,False
+13914,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+13912,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+13911,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+13909,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+13908,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+13907,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+14015,Pseudomonadota,microaerophile,False,False,False,False,False,True
+15068,Actinomycetota,,False,False,True,False,False,False
+15052,Actinomycetota,obligate aerobe,False,False,True,False,True,False
+15269,Actinomycetota,,False,False,True,False,False,False
+15211,Actinomycetota,,False,False,True,False,False,False
+15344,Actinomycetota,,False,False,True,False,False,False
+15306,Actinomycetota,,False,False,True,False,False,False
+15471,Actinomycetota,,False,False,True,False,False,False
+16061,Actinomycetota,,False,False,True,False,False,False
+16029,Actinomycetota,,False,False,True,False,False,False
+16448,Actinomycetota,,False,False,True,False,False,False
+16506,Actinomycetota,,False,False,True,False,False,False
+16505,Actinomycetota,,False,False,True,False,False,False
+16695,Bacillota,anaerobe,False,False,False,True,False,False
+16690,Bacillota,anaerobe,False,False,False,True,False,False
+16679,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+16677,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+16673,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+16672,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+16665,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+16662,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+16790,Bacillota,anaerobe,False,False,False,True,False,False
+16789,Bacillota,anaerobe,False,False,False,True,False,False
+16736,Pseudomonadota,,False,False,False,False,False,True
+16898,Bacillota,anaerobe,False,False,False,True,False,False
+16890,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+16889,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+16867,Methanobacteriota,anaerobe,False,True,True,True,False,False
+16866,Methanobacteriota,,False,True,False,False,False,False
+16823,Bacillota,anaerobe,False,False,False,True,False,False
+17084,Pseudomonadota,aerobe,False,False,False,False,True,False
+17079,Pseudomonadota,,False,False,False,False,False,True
+17030,Thermoproteota,anaerobe,False,False,False,True,False,False
+17149,Bacillota,anaerobe,False,False,False,True,False,False
+17459,Pseudomonadota,aerobe,False,False,False,False,True,False
+17428,Pseudomonadota,,False,False,False,False,False,True
+17427,Pseudomonadota,,False,False,False,False,False,True
+17421,Pseudomonadota,,False,False,False,False,False,True
+17419,Pseudomonadota,,False,False,False,False,False,True
+17418,Pseudomonadota,,False,False,False,False,False,True
+17406,Pseudomonadota,aerobe,False,False,False,False,True,False
+17403,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+17568,Pseudomonadota,aerobe,False,False,True,False,True,False
+17693,Actinomycetota,aerobe,False,False,True,False,True,False
+17676,Bacillota,anaerobe,False,False,False,True,False,False
+17672,Acidobacteriota,anaerobe,False,False,False,True,False,False
+17663,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+17659,Pseudomonadota,,False,False,True,False,False,False
+17648,Aquificota,anaerobe,False,True,False,True,False,False
+17646,Aquificota,anaerobe,False,True,False,True,False,False
+17643,Aquificota,anaerobe,False,True,False,True,False,False
+17627,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+17776,Synergistota,anaerobe,False,False,False,True,False,False
+17897,Pseudomonadota,facultative anaerobe; microaerophile,False,False,False,False,False,True
+17894,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+17855,Methanobacteriota,anaerobe,False,True,True,True,False,False
+17847,Pseudomonadota,microaerophile,False,False,False,False,False,True
+17846,Pseudomonadota,microaerophile,False,False,False,False,False,True
+17817,Bacteroidota,anaerobe,False,False,False,True,False,False
+17810,Bacteroidota,anaerobe,False,False,False,True,False,False
+17983,Bacillota,anaerobe,False,False,False,True,False,False
+17952,Pseudomonadota,aerobe; microaerophile,False,False,False,False,True,False
+17945,Pseudomonadota,microaerophile,False,False,False,False,False,True
+17911,Pseudomonadota,aerobe,False,False,False,False,True,False
+17902,Pseudomonadota,aerobe,False,False,False,False,True,False
+17901,Pseudomonadota,aerobe,False,False,False,False,True,False
+18098,Methanobacteriota,anaerobe,False,True,False,True,False,False
+18093,Acidobacteriota,anaerobe,False,False,False,True,False,False
+18101,Methanobacteriota,anaerobe,False,True,False,True,False,False
+22991,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+22990,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+23100,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+23093,Pseudomonadota,aerobe,False,False,False,False,True,False
+23031,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+23392,Not assigned to order,anaerobe,False,False,False,True,False,False
+23331,Bacillota,anaerobe,False,False,False,True,False,False
+23328,Bacillota,anaerobe,False,False,False,True,False,False
+23490,Pseudomonadota,,False,False,False,False,False,True
+23885,Deferribacterota,anaerobe,False,False,False,True,False,False
+24052,Pseudomonadota,microaerophile,False,False,False,False,False,True
+24177,Pseudomonadota,aerobe,False,False,False,False,True,False
+24102,Pseudomonadota,anaerobe,False,False,False,True,False,False
+24101,Pseudomonadota,anaerobe; facultative anaerobe,False,False,False,True,False,False
+24488,Pseudomonadota,,False,False,False,False,False,True
+24529,Pseudomonadota,anaerobe,False,False,False,True,False,False
+24773,Acidobacteriota,anaerobe,False,False,False,True,False,False
+24751,Pseudomonadota,aerobe,False,False,False,False,True,False
+24750,Pseudomonadota,,False,False,False,False,False,True
+24744,Synergistota,anaerobe,False,False,False,True,False,False
+24819,Thermoproteota,,False,False,False,False,False,True
+24814,Verrucomicrobiota,aerobe,False,False,False,False,True,False
+24812,Pseudomonadota,,False,False,False,False,False,True
+130138,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+130290,Pseudomonadota,microaerophile,False,False,False,False,False,True
+130287,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+130286,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+130282,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+130394,Methanobacteriota,anaerobe,False,True,False,True,False,False
+130472,Pseudomonadota,,False,False,False,False,False,True
+130468,Pseudomonadota,anaerobe,False,False,False,True,False,False
+130581,Pseudomonadota,,False,False,False,False,False,True
+130650,Pseudomonadota,aerobe; anaerobe,False,False,False,True,True,False
+130850,Pseudomonadota,,False,False,False,False,False,True
+130815,Pseudomonadota,,False,False,False,False,False,True
+130982,Pseudomonadota,,False,False,False,False,False,True
+130981,Pseudomonadota,,False,False,False,False,False,True
+130979,Actinomycetota,,False,False,False,False,False,True
+131296,Pseudomonadota,,False,False,False,False,False,True
+131397,Bacillota,anaerobe,False,False,False,True,False,False
+131381,Pseudomonadota,,False,False,False,False,False,True
+131351,Thermotogota,anaerobe,False,False,False,True,False,False
+131347,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+131331,Verrucomicrobiota,,False,False,False,False,False,True
+131465,Bacillota,anaerobe,False,False,False,True,False,False
+131449,Bacillota,anaerobe,False,False,False,True,False,False
+131448,Pseudomonadota,microaerophile,False,False,False,False,False,True
+131447,Bacillota,aerobe; anaerobe,False,False,False,True,True,False
+131787,Pseudomonadota,,False,False,False,False,False,True
+131782,Pseudomonadota,,False,False,False,False,False,True
+131781,Pseudomonadota,,False,False,False,False,False,True
+131780,Pseudomonadota,,False,False,False,False,False,True
+131778,Pseudomonadota,,False,False,False,False,False,True
+131777,Pseudomonadota,,False,False,False,False,False,True
+131776,Pseudomonadota,,False,False,False,False,False,True
+131768,Pseudomonadota,,False,False,False,False,False,True
+131765,Pseudomonadota,,False,False,False,False,False,True
+131761,Pseudomonadota,,False,False,False,False,False,True
+131755,Pseudomonadota,,False,False,False,False,False,True
+131754,Pseudomonadota,,False,False,False,False,False,True
+131724,Actinomycetota,aerobe,False,False,False,False,True,False
+131722,Actinomycetota,aerobe,False,False,False,False,True,False
+132082,Aquificota,microaerophile,False,True,False,False,False,False
+132056,Pseudomonadota,,False,False,False,False,False,True
+132055,Pseudomonadota,,False,False,False,False,False,True
+132054,Pseudomonadota,,False,False,False,False,False,True
+132053,Pseudomonadota,,False,False,False,False,False,True
+132013,Acidobacteria,,False,False,False,False,False,True
+132294,Aquificota,,False,True,False,False,False,False
+132266,Pseudomonadota,aerobe,False,False,False,False,True,False
+132208,Bacillota,anaerobe,False,False,False,True,False,False
+132366,Pseudomonadota,,False,False,False,False,False,True
+132358,Pseudomonadota,,False,False,False,False,False,True
+132357,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+132490,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+132452,Thermodesulfobacteriota,obligate anaerobe,False,False,False,True,False,False
+132576,Pseudomonadota,anaerobe,False,False,False,True,False,False
+132503,Kiritimatiellota,,False,False,False,False,False,True
+132685,Pseudomonadota,,False,False,False,False,False,True
+132647,Thermodesulfobacteriota,obligate anaerobe,False,False,False,True,False,False
+132642,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+132628,Pseudomonadota,obligate aerobe,False,False,False,False,True,False
+132624,Pseudomonadota,facultative anaerobe; microaerophile,False,False,False,False,False,True
+132738,Actinomycetota,,False,False,False,False,False,True
+133093,Pseudomonadota,aerobe,False,False,False,False,True,False
+133073,Pseudomonadota,aerobe,False,False,False,False,True,False
+133068,Bacillota,anaerobe,False,False,False,True,False,False
+133051,Thermodesulfobacteriota,,False,False,False,False,False,True
+133049,Pseudomonadota,,False,False,False,False,False,True
+133036,Pseudomonadota,,False,False,False,False,False,True
+133112,Actinomycetota,aerobe,False,False,False,False,True,False
+133437,Pseudomonadota,aerobe,False,False,False,False,True,False
+139852,Pseudomonadota,,False,False,False,False,False,True
+139993,Pseudomonadota,,False,False,False,False,False,True
+140090,Pseudomonadota,aerobe,False,False,False,False,True,False
+140082,Pseudomonadota,,False,False,False,False,False,True
+140189,Cyanobacteriota,,True,False,False,False,False,False
+140121,Cyanobacteriota,,True,False,False,False,False,False
+140118,Cyanobacteriota,,True,False,False,False,False,False
+140281,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+140203,Cyanobacteriota,,True,False,True,False,False,False
+140202,Cyanobacteriota,,True,False,False,False,False,False
+140388,Pseudomonadota,,False,False,False,False,False,True
+140361,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+140360,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+140422,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+140413,Thermodesulfobacteriota,,False,False,False,False,False,True
+140821,Bacteroidota,obligate anaerobe,False,False,False,True,False,False
+141096,Actinomycetota,aerobe,False,False,False,False,True,False
+156428,Pseudomonadota,aerobe,False,False,False,False,True,False
+157975,Verrucomicrobiota,,False,False,False,False,False,True
+157948,Thermoproteota,aerobe,False,False,False,False,True,False
+158083,Pseudomonadota,,False,False,False,False,False,True
+158081,Pseudomonadota,,False,False,False,False,False,True
+158080,Pseudomonadota,,False,False,False,False,False,True
+158019,Methanobacteriota,,False,True,False,False,False,False
+158120,Pseudomonadota,,False,False,False,False,False,True
+158119,Pseudomonadota,,False,False,False,False,False,True
+158118,Pseudomonadota,,False,False,False,False,False,True
+158117,Pseudomonadota,,False,False,False,False,False,True
+158294,Pseudomonadota,,False,False,False,False,False,True
+158272,Bacteroidota,,False,False,False,False,False,True
+158271,Bacteroidota,,False,False,False,False,False,True
+158255,Pseudomonadota,aerobe,False,False,False,False,True,False
+158251,Planctomycetota,anaerobe,False,False,False,True,False,False
+158250,Planctomycetota,anaerobe,False,False,False,True,False,False
+158249,Planctomycetota,,False,False,False,False,False,True
+158233,Actinomycetota,,False,False,False,False,False,True
+158224,Pseudomonadota,,False,False,False,False,False,True
+158218,Cyanobacteriota,,True,False,False,False,False,False
+158214,Cyanobacteriota,,True,False,False,False,False,False
+158372,Actinomycetota,aerobe,False,False,False,False,True,False
+158360,Bacillota,,False,False,False,False,False,True
+158356,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
+158350,Thermodesulfobacteriota,,False,False,False,False,False,True
+158328,Cyanobacteriota,,True,False,False,False,False,False
+158497,Methanobacteriota,obligate anaerobe,False,True,False,True,False,False
+158489,Bacillota,,False,False,False,False,False,True
+158487,Thermoproteota,aerobe,False,False,False,False,True,False
+158460,Nitrospirae,,False,True,False,False,False,False
+159192,Pseudomonadota,aerobe; obligate aerobe,False,False,False,False,True,False
+159447,Pseudomonadota,,False,False,False,False,False,True
+159440,Planctomycetota,anaerobe,False,False,False,True,False,False
+159517,Actinomycetota,,False,False,False,False,False,True
+159666,Cyanobacteriota,,True,False,False,False,False,False
+159665,Cyanobacteriota,,True,False,True,False,False,False
+159613,Thermodesulfobacteriota,,False,False,False,False,False,True
+159994,Pseudomonadota,,False,False,False,False,False,True
+160292,Thermodesulfobacteriota,,False,False,False,False,False,True
+160371,Methanobacteriota,,False,True,False,False,False,False
+160328,Pseudomonadota,,False,False,False,False,False,True
+160321,Atribacterota,,False,False,False,False,False,True
+160479,Aquificota,,False,True,False,False,False,False
+160434,Pseudomonadota,,False,False,False,False,False,True
+160797,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
+160832,Pseudomonadota,,False,False,False,False,False,True
+162622,Pseudomonadota,,False,False,False,False,False,True
+164869,Pseudomonadota,,False,False,False,False,False,True
+167961,Thermodesulfobacteriota,,False,False,False,False,False,True
+168323,Pseudomonadota,,False,False,False,False,False,True
+168472,Pseudomonadota,,False,False,False,False,False,True
+168732,Thermomicrobiota,,False,False,False,False,False,True
+169465,Bacillota,,False,False,False,False,False,True
+169460,Pseudomonadota,,False,False,False,False,False,True
+169562,Cyanobacteriota,,True,False,False,False,False,False
+169694,Thermodesulfobacteriota,,False,False,False,False,False,True
+169772,Nitrospirota,,False,True,False,False,False,False
+169771,Pseudomonadota,,False,False,False,False,False,True
+169740,Thermodesulfobacteriota,,False,False,False,False,False,True
+169734,Pseudomonadota,,False,False,False,False,False,True
+169733,Pseudomonadota,,False,False,False,False,False,True
+169730,Pseudomonadota,,False,False,False,False,False,True
+169721,Deferribacterota,,False,False,False,False,False,True
+170041,Pseudomonadota,,False,False,True,False,False,False
+175359,Cyanobacteriota,,True,False,False,False,False,False
+175358,Cyanobacteriota,,True,False,False,False,False,False
+175357,Cyanobacteriota,,True,False,False,False,False,False
+175502,Kiritimatiellota,,False,False,False,False,False,True
+177048,Deferribacterota,,False,False,False,False,False,True
