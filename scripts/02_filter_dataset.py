@@ -19,6 +19,7 @@ from pathlib import Path
 import pandas as pd
 
 from magmedia import manual_media, trophic
+from magmedia.filtering import UNDEFINED_INGREDIENTS, mask_undefined, semi_defined_media
 from magmedia.bacdive import iter_cached_records
 from magmedia.checks import EmptyExtraction, assert_extracted, assert_non_empty
 
@@ -26,10 +27,6 @@ ROOT = Path(__file__).resolve().parents[1]
 INTERIM = ROOT / "data" / "interim"
 PROCESSED = ROOT / "data" / "processed"
 RESULTS = ROOT / "results"
-
-#: Non-complex media are "semi-defined" when they still carry an ingredient
-#: of undefined composition. Excluded, not masked -- see PLAN.md.
-UNDEFINED_INGREDIENTS = {"Yeast extract", "Trypticase peptone"}
 
 exclusions: list[dict] = []
 
@@ -115,31 +112,35 @@ def filter_pairs(pairs: pd.DataFrame, media: pd.DataFrame, comp: pd.DataFrame) -
     step("4. not a complex medium", held["bacdive_id"].nunique(),
          defined["bacdive_id"].nunique())
 
-    # 5. semi-defined media are excluded too, decided 2026-12-22
-    semi = set(comp[comp["name"].isin(UNDEFINED_INGREDIENTS)]["medium_id"]) & set(
-        defined["mediadive_id"]
-    )
+    # 5. semi-defined media are KEPT, with the undefined component masked.
+    # Excluding them zeroed Chlorobiota and halved the methanogens; see PLAN.md.
+    semi = semi_defined_media(comp) & set(defined["mediadive_id"])
     for medium_id in sorted(semi):
-        names = sorted(
+        for name in sorted(
             set(comp[(comp["medium_id"] == medium_id)
                      & (comp["name"].isin(UNDEFINED_INGREDIENTS))]["name"])
-        )
-        exclude("medium", medium_id, "semi_defined_medium", ", ".join(names))
-    fully = defined[~defined["mediadive_id"].isin(semi)]
-    cost = defined["bacdive_id"].nunique() - fully["bacdive_id"].nunique()
-    step("5. not semi-defined", defined["bacdive_id"].nunique(),
-         fully["bacdive_id"].nunique())
+        ):
+            exclude("ingredient", f"{medium_id}:{name}",
+                    "masked_undefined_component",
+                    "medium kept, component removed from the composition")
+    step("5. semi-defined kept, masked", defined["bacdive_id"].nunique(),
+         defined["bacdive_id"].nunique())
+    print(f"       {len(semi)} media masked: {', '.join(sorted(semi))}")
+    fully = defined
 
     # 6. a genome is required; rule 1 means the benchmark runs on one
-    qualified = fully[fully["genome_accessions"].apply(len) > 0]
+    qualified = fully[fully["genome_accessions"].apply(len) > 0].copy()
     for sid in set(fully["bacdive_id"]) - set(qualified["bacdive_id"]):
         exclude("strain", sid, "no_genome_accession")
     step("6. genome accession present", fully["bacdive_id"].nunique(),
          qualified["bacdive_id"].nunique())
 
-    print(f"\n  semi-defined exclusion cost: {cost} strains "
-          f"(before the genome requirement)")
-    return qualified
+    # The flag step 7 splits on, so every result can be reported both ways.
+    qualified["semi_defined_masked"] = qualified["mediadive_id"].isin(semi)
+    n_masked = qualified[qualified["semi_defined_masked"]]["bacdive_id"].nunique()
+    print(f"\n  strains resting on a masked medium: {n_masked} "
+          f"({100 * n_masked / qualified['bacdive_id'].nunique():.1f}%)")
+    return qualified, semi
 
 
 def read_oxygen(strain_ids: set) -> dict[int, list[str]]:
@@ -184,11 +185,14 @@ def main() -> int:
           f"{len(comp):,} composition rows")
     media, comp = add_manual_media(media, comp)
 
-    qualified = filter_pairs(pairs, media, comp)
+    qualified, semi = filter_pairs(pairs, media, comp)
+    # The masked composition is what steps 4 and 5 consume.
+    comp = mask_undefined(comp)
     assert_non_empty(qualified, context="qualified set")
     assert_extracted(
         qualified,
-        ["bacdive_id", "mediadive_id", "phylum", "genus", "species", "genome_accessions"],
+        ["bacdive_id", "mediadive_id", "phylum", "genus", "species",
+         "genome_accessions", "semi_defined_masked"],
         context="qualified set",
     )
 
@@ -196,6 +200,9 @@ def main() -> int:
     trophy = describe_trophy(qualified, comp, oxygen)
 
     qualified.to_parquet(PROCESSED / "qualified_strains.parquet", index=False)
+    comp[comp["medium_id"].isin(set(qualified["mediadive_id"]))].to_parquet(
+        PROCESSED / "medium_composition.parquet", index=False
+    )
     pd.DataFrame(exclusions).to_csv(PROCESSED / "exclusions.csv", index=False)
     trophy.to_csv(RESULTS / "dataset_trophic_description.csv", index=False)
 
@@ -207,6 +214,8 @@ def main() -> int:
           f"genera {qualified['genus'].nunique():,} | "
           f"media {qualified['mediadive_id'].nunique():,} | "
           f"phyla {qualified['phylum'].nunique()}")
+    masked = qualified[qualified["semi_defined_masked"]]["bacdive_id"].nunique()
+    print(f"of which resting on a masked semi-defined medium: {masked}")
     print(f"\nexclusions written: {len(exclusions):,} rows")
     print(pd.DataFrame(exclusions)["reason"].value_counts().to_string())
 

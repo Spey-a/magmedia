@@ -55,11 +55,17 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 2038,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
 2036,Pseudomonadota,,False,False,False,False,False,True
 2008,Pseudomonadota,,False,False,False,False,False,True
+2287,Bacillota,anaerobe; facultative anaerobe,False,False,False,True,False,False
 2232,Pseudomonadota,anaerobe; facultative anaerobe,False,False,False,True,False,False
 2224,Pseudomonadota,anaerobe,False,False,False,True,False,False
 2223,Pseudomonadota,anaerobe,False,False,False,True,False,False
+2398,Chlorobiota,anaerobe; obligate anaerobe,False,False,False,True,False,False
+2396,Chlorobiota,anaerobe; obligate anaerobe,False,False,False,True,False,False
+2395,Chlorobiota,anaerobe; obligate anaerobe,False,False,False,True,False,False
 2339,Pseudomonadota,aerobe,False,False,False,False,True,False
 2495,Chrysiogenota,anaerobe,False,False,False,True,False,False
+2403,Chlorobiota,anaerobe,False,False,False,True,False,False
+2402,Chlorobiota,anaerobe,False,False,False,True,False,False
 2753,Bacillota,anaerobe,False,False,False,True,False,False
 2743,Bacillota,anaerobe,False,False,False,True,False,False
 2888,Pseudomonadota,obligate aerobe,False,False,False,False,True,False
@@ -172,6 +178,7 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 5784,Fusobacteriota,anaerobe,False,False,False,True,False,False
 5782,Fusobacteriota,anaerobe,False,False,False,True,False,False
 5755,Actinomycetota,,False,False,False,False,False,True
+5881,Methanobacteriota,,False,True,False,False,False,False
 5807,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
 5806,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
 5804,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
@@ -196,7 +203,13 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 6113,Pseudomonadota,anaerobe,False,False,False,True,False,False
 6112,Pseudomonadota,anaerobe,False,False,False,True,False,False
 6361,Bacillota,anaerobe,False,False,False,True,False,False
+6896,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6998,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6994,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6993,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6991,Methanobacteriota,anaerobe,False,True,False,True,False,False
 6990,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6989,Methanobacteriota,anaerobe,False,True,False,True,False,False
 6988,Methanobacteriota,anaerobe,False,True,False,True,False,False
 6987,Methanobacteriota,anaerobe,False,True,False,True,False,False
 6986,Methanobacteriota,anaerobe,False,True,False,True,False,False
@@ -205,12 +218,29 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 6983,Methanobacteriota,anaerobe,False,True,False,True,False,False
 6982,Methanobacteriota,anaerobe,False,True,False,True,False,False
 6981,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6979,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6953,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6952,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6951,Methanobacteriota,anaerobe,False,True,False,True,False,False
+6950,Methanobacteriota,anaerobe,False,True,False,True,False,False
 6949,Methanobacteriota,anaerobe,False,True,False,True,False,False
 7076,Methanobacteriota,anaerobe,False,True,False,True,False,False
 7053,Methanobacteriota,anaerobe,False,True,False,True,False,False
 7044,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7043,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7042,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7041,Methanobacteriota,anaerobe,False,True,False,True,False,False
 7039,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7036,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7033,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7032,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7031,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7030,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7022,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7020,Methanobacteriota,anaerobe,False,True,False,True,False,False
 7003,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7002,Methanobacteriota,anaerobe,False,True,False,True,False,False
+7001,Methanobacteriota,anaerobe,False,True,False,True,False,False
 7197,Pseudomonadota,aerobe,False,False,False,False,True,False
 7195,Pseudomonadota,aerobe,False,False,False,False,True,False
 7173,Pseudomonadota,aerobe,False,False,False,False,True,False
@@ -357,7 +387,14 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 16823,Bacillota,anaerobe,False,False,False,True,False,False
 17084,Pseudomonadota,aerobe,False,False,False,False,True,False
 17079,Pseudomonadota,,False,False,False,False,False,True
+17048,Thermotogota,aerobe; anaerobe,False,False,False,True,True,False
+17047,Thermotogota,anaerobe,False,False,False,True,False,False
+17045,Thermotogota,anaerobe,False,False,False,True,False,False
 17030,Thermoproteota,anaerobe,False,False,False,True,False,False
+17028,Thermoproteota,anaerobe,False,False,False,True,False,False
+17027,Thermoproteota,anaerobe,False,False,False,True,False,False
+17025,Thermoproteota,anaerobe,False,False,False,True,False,False
+17024,Thermoproteota,anaerobe,False,False,False,True,False,False
 17149,Bacillota,anaerobe,False,False,False,True,False,False
 17459,Pseudomonadota,aerobe,False,False,False,False,True,False
 17428,Pseudomonadota,,False,False,False,False,False,True
@@ -404,6 +441,7 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 23328,Bacillota,anaerobe,False,False,False,True,False,False
 23490,Pseudomonadota,,False,False,False,False,False,True
 23885,Deferribacterota,anaerobe,False,False,False,True,False,False
+23848,Pseudomonadota,anaerobe,False,False,False,True,False,False
 24052,Pseudomonadota,microaerophile,False,False,False,False,False,True
 24177,Pseudomonadota,aerobe,False,False,False,False,True,False
 24102,Pseudomonadota,anaerobe,False,False,False,True,False,False
@@ -417,6 +455,7 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 24819,Thermoproteota,,False,False,False,False,False,True
 24814,Verrucomicrobiota,aerobe,False,False,False,False,True,False
 24812,Pseudomonadota,,False,False,False,False,False,True
+24801,Chlorobiota,facultative anaerobe,False,False,False,False,False,True
 130138,Pseudomonadota,facultative anaerobe,False,False,False,False,False,True
 130290,Pseudomonadota,microaerophile,False,False,False,False,False,True
 130287,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
@@ -433,6 +472,7 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 130981,Pseudomonadota,,False,False,False,False,False,True
 130979,Actinomycetota,,False,False,False,False,False,True
 131296,Pseudomonadota,,False,False,False,False,False,True
+131258,Methanobacteriota,aerobe,False,True,False,False,False,False
 131397,Bacillota,anaerobe,False,False,False,True,False,False
 131381,Pseudomonadota,,False,False,False,False,False,True
 131351,Thermotogota,anaerobe,False,False,False,True,False,False
@@ -473,6 +513,7 @@ bacdive_id,phylum,oxygen,phototroph,chemolithotroph,diazotroph,anaerobe,aerobic_
 132576,Pseudomonadota,anaerobe,False,False,False,True,False,False
 132503,Kiritimatiellota,,False,False,False,False,False,True
 132685,Pseudomonadota,,False,False,False,False,False,True
+132665,Methanobacteriota,obligate anaerobe,False,True,False,True,False,False
 132647,Thermodesulfobacteriota,obligate anaerobe,False,False,False,True,False,False
 132642,Thermodesulfobacteriota,anaerobe,False,False,False,True,False,False
 132628,Pseudomonadota,obligate aerobe,False,False,False,False,True,False

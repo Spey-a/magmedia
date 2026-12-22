@@ -151,7 +151,8 @@ result worth publishing.
 - [ ] **7. Evaluate.** Metrics plus both controls, broken down by completeness,
       by phylum, and by oxygen requirement. Taxa whose trophic class could not
       be called from the genome are reported as their own group, never folded
-      into the headline number.
+      into the headline number. Every result is reported twice, with and
+      without the masked semi-defined media.
 
 ## Decisions
 
@@ -214,6 +215,17 @@ The consequence: **exchange reactions are set per trophic class before the
 minimal medium is computed**, opening N₂, CO₂, light and the appropriate
 electron acceptors for the classes that use them.
 
+**The proxy leaves 32.5% undetermined, and that is the bar.** Labelling the
+615 qualifying strains from what we already have — BacDive's oxygen field,
+the lineage, and whether the recipe carries a bulk nitrogen source — reaches
+anaerobe 42.0%, aerobic heterotroph 16.6%, chemolithotroph 11.5%, diazotroph
+8.8%, phototroph 2.3%, and **undetermined 32.5%** (flags overlap; see
+`results/dataset_trophic_description.csv`). That proxy is cheap, uses no
+genome, and is forbidden as a pipeline input. The genome-based classification
+in step 4 is measured against it: if it cannot call trophic class for more
+than 67.5% of the taxa, it is not earning the work it costs, and the honest
+move is to say so rather than to ship it.
+
 **That classification comes from the genome** — nitrogenase genes, carbon
 fixation pathways, photosystems, hydrogenases — and never from a published
 phenotype table about the test taxon, which rule 1 forbids. This is a real
@@ -235,37 +247,39 @@ definition, and averaging those in would understate the pipeline on the taxa
 it did classify, while hiding how often classification fails. Both numbers
 are findings; mixing them produces neither.
 
-**Semi-defined media are excluded (2026-12-22).** A medium MediaDive flags
-non-complex but whose composition still carries an ingredient of undefined
-makeup — in practice yeast extract or Trypticase peptone — is excluded rather
-than included with the undefined component masked. With 574 strains
-qualifying without them, there is no reason to carry the masking assumption,
-and every number it touches, through the whole benchmark for the sake of a
-few dozen more.
+**Semi-defined media are included, with the undefined component masked
+(decided and reversed 2026-12-22).** A medium MediaDive flags non-complex but
+whose composition still carries an ingredient of undefined makeup — in
+practice yeast extract or Trypticase peptone — is kept. The undefined
+component is removed from the composition, and the strain is flagged with
+`semi_defined_masked` in `data/processed/qualified_strains.parquet`.
 
 Seven media are affected: 29 (Pfennig's Medium II), 141 (Methanogenium,
 H₂/CO₂), 390 (Pyrobaculum), 718 (Petrotoga), 927 (Halorhabdus utahensis),
 1374 (Ignavibacteria) and 1469 (Thermochromatium/Allochromatium).
 
-**What the decision costs, so it can be revisited: 41 strains**, and the loss
-is not spread evenly — that is the part worth watching:
+They were excluded first, and the exclusion was reversed because of what it
+cost:
 
-| phylum | strains lost | left in the qualified set |
+| phylum | lost by excluding | with the media kept |
 |---|---:|---:|
-| Methanobacteriota | 26 | 25 |
-| Chlorobiota | 6 | **0** |
-| Thermoproteota | 4 | 4 |
-| Thermotogota | 3 | 1 |
-| Bacillota | 1 | 40 |
-| Pseudomonadota | 1 | 302 |
+| Methanobacteriota | 26 | 51 |
+| Chlorobiota | 6 | 6 |
+| Thermoproteota | 4 | 8 |
+| Thermotogota | 3 | 4 |
 
-It removes **half the methanogens** and **every green sulfur bacterium**.
-Those are anaerobic chemolithotrophs and anaerobic phototrophs — exactly the
-trophic classes whose exchange configuration step 4 has to get right, and
-exactly where the benchmark would be most informative. If the defined set
-turns out to be skewed in a way that matters, this is the first decision to
-reopen, and masking yeast extract in those seven recipes is the cheapest way
-to buy back coverage. It is recorded as a decision, not a law.
+Excluding them **zeroed Chlorobiota** and removed **half the methanogens**.
+Green sulfur bacteria are anaerobic phototrophs and methanogens are anaerobic
+chemolithotrophs: two of the four trophic classes the step 4 exchange
+configuration exists to handle. A class with no test taxa cannot be measured
+at all, and an unmeasurable class is worse than a slightly dirtier one — the
+masking assumption is visible and flagged, whereas a missing class is
+invisible in every table. 41 strains (6.7% of 615) rest on a masked medium.
+
+**Step 7 reports every result twice: with and without the masked media.** If
+the two agree, the masking assumption cost nothing and the broader coverage
+is free. If they disagree, that difference is itself a finding about how much
+the undefined components were contributing, and it is reported as one.
 
 ## Open questions
 
@@ -279,7 +293,8 @@ to buy back coverage. It is recorded as a decision, not a law.
   and is right whenever a strain does have several.
 
 - ~~Semi-defined media: include with the undefined components masked, or
-  exclude?~~ **Excluded, 2026-12-22.** See the decision below.
+  exclude?~~ **Included with the components masked, 2026-12-22**, after first
+  deciding to exclude them. See the decision above.
 - ~~Is there an existing MAG→medium benchmark we should be comparing against
   rather than building?~~ **Answered 2026-12-22: no.** See "Prior art" above.
   Build it. The nearest resources are 16S→medium-category, not
