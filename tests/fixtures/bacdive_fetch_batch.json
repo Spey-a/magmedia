@@ -1,0 +1,654 @@
+{
+ "count": 3,
+ "next": null,
+ "previous": null,
+ "results": {
+  "689": {
+   "General": {
+    "@ref": 2020,
+    "BacDive-ID": 689,
+    "DSM-Number": 13,
+    "keywords": [
+     "genome sequence",
+     "16S sequence",
+     "Bacteria",
+     "facultative anaerobe",
+     "spore-forming",
+     "Gram-positive",
+     "motile",
+     "rod-shaped"
+    ],
+    "description": "Bacillus licheniformis Gibson 46 is a facultative anaerobe, spore-forming, Gram-positive bacterium of the family Bacillaceae.",
+    "NCBI tax id": [
+     {
+      "NCBI tax id": 1402,
+      "Matching level": "species"
+     },
+     {
+      "NCBI tax id": 279010,
+      "Matching level": "strain"
+     }
+    ],
+    "strain history": [
+     {
+      "@ref": 2020,
+      "history": "DSMZ <- ATCC <- R.E. Gordon <- T. Gibson, 46"
+     },
+     {
+      "@ref": 67770,
+      "history": "JCM <-- CCM 2145 <-- R. E. Gordon <-- T. Gibson 46."
+     },
+     {
+      "@ref": 120596,
+      "history": "CIP <- 1952, R.E. Gordon, New Jersey Agri. Exper. Stat., New Brunswick, USA: strain 1264 <- 1948, T. Gibson: strain 46"
+     }
+    ],
+    "doi": "10.13145/bacdive689.20261215.12"
+   },
+   "Name and taxonomic classification": {
+    "LPSN": {
+     "@ref": 20215,
+     "description": "domain/bacteria",
+     "keyword": "phylum/bacillota",
+     "domain": "Bacteria",
+     "phylum": "Bacillota",
+     "class": "Bacilli",
+     "order": "Caryophanales",
+     "family": "Bacillaceae",
+     "genus": "Bacillus",
+     "species": "Bacillus licheniformis",
+     "full scientific name": "<I>Bacillus</I> <I>licheniformis</I> (Weigmann 1898) Chester 1901 (Approved Lists 1980)",
+     "synonyms": {
+      "@ref": 20215,
+      "synonym": "Clostridium licheniforme"
+     }
+    },
+    "@ref": 2020,
+    "domain": "Bacteria",
+    "phylum": "Bacillota",
+    "class": "Bacilli",
+    "order": "Caryophanales",
+    "family": "Bacillaceae",
+    "genus": "Bacillus",
+    "species": "Bacillus licheniformis",
+    "full scientific name": "<I>Bacillus</I> <I>licheniformis</I> (Weigmann 1898) Chester 1901 (Approved Lists 1980)",
+    "strain designation": "Gibson 46, 46, 1264",
+    "type strain": "yes"
+   },
+   "Culture and growth conditions": {
+    "culture medium": [
+     {
+      "@ref": 41799,
+      "name": "MEDIUM 3 - Columbia agar",
+      "growth": "yes",
+      "composition": "Columbia agar (39.000 g);distilled water (1000.000 ml)"
+     },
+     {
+      "@ref": 2020,
+      "name": "NUTRIENT AGAR (DSMZ Medium 1)",
+      "growth": "yes",
+      "link": "https://mediadive.dsmz.de/medium/1",
+      "composition": "Name: NUTRIENT AGAR (DSMZ Medium 1)\nComposition:\nAgar 15.0 g/l\nPeptone 5.0 g/l\nMeat extract 3.0 g/l\nDistilled water"
+     },
+     {
+      "@ref": 120596,
+      "name": "CIP Medium 72",
+      "growth": "yes",
+      "link": "https://catalogue-crbip.pasteur.fr/fiche_milieu.xhtml?crbip=72"
+     },
+     {
+      "@ref": 120596,
+      "name": "CIP Medium 3",
+      "growth": "yes",
+      "link": "https://catalogue-crbip.pasteur.fr/fiche_milieu.xhtml?crbip=3"
+     }
+    ],
+    "culture temp": [
+     {
+      "@ref": 2020,
+      "growth": "positive",
+      "type": "growth",
+      "temperature": "37"
+     },
+     {
+      "@ref": 41799,
+      "growth": "positive",
+      "type": "growth",
+      "temperature": "30"
+     },
+     {
+      "@ref": 44991,
+      "growth": "positive",
+      "type": "growth",
+      "temperature": "37"
+     },
+     {
+      "@ref": 67770,
+      "growth": "positive",
+      "type": "growth",
+      "temperature": "37"
+     },
+     {
+      "@ref": 120596,
+      "growth": "positive",
+      "type": "growth",
+      "temperature": "22-55"
+     },
+     {
+      "@ref": 120596,
+      "growth": "negative",
+      "type": "growth",
+      "temperature": "10"
+     }
+    ],
+    "culture pH": {
+     "@ref": 120596,
+     "ability": "positive",
+     "type": "growth",
+     "pH": "6"
+    }
+   },
+   "Sequence information": {
+    "Genome sequences": [
+     {
+      "@ref": 66792,
+      "description": "ASM609433v1 assembly for Bacillus licheniformis ATCC 14580",
+      "assembly level": "complete",
+      "INSDC accession": "GCA_006094335",
+      "BV-BRC accession": "1402.297",
+      "IMG accession": "8112430766",
+      "NCBI tax ID": 1402,
+      "score": 98.91
+     },
+     {
+      "@ref": 66792,
+      "description": "ASM842v1 assembly for Bacillus licheniformis DSM 13 = ATCC 14580",
+      "assembly level": "complete",
+      "INSDC accession": "GCA_000008425",
+      "BV-BRC accession": "279010.12",
+      "IMG accession": "639279303",
+      "NCBI tax ID": 279010,
+      "score": 98.98
+     },
+     {
+      "@ref": 66792,
+      "description": "ASM1164v1 assembly for Bacillus licheniformis DSM 13 = ATCC 14580 ATCC 14580; DSM 13",
+      "assembly level": "complete",
+      "INSDC accession": "GCA_000011645",
+      "BV-BRC accession": "279010.13",
+      "IMG accession": "639279304",
+      "NCBI tax ID": 279010,
+      "score": 98.88
+     },
+     {
+      "@ref": 66792,
+      "description": "52363_G01 assembly for Bacillus licheniformis NCTC10341",
+      "assembly level": "complete",
+      "INSDC accession": "GCA_900637645",
+      "BV-BRC accession": "1402.266",
+      "IMG accession": "8116440873",
+      "NCBI tax ID": 1402,
+      "score": 71.35
+     },
+     {
+      "@ref": 124043,
+      "description": "ASM2263055v1 assembly for Bacillus licheniformis DSM 13",
+      "assembly level": "complete",
+      "INSDC accession": "GCA_022630555",
+      "BV-BRC accession": "1402.577",
+      "IMG accession": "8115844112",
+      "NCBI tax ID": 1402,
+      "score": 98.52
+     },
+     {
+      "@ref": 124043,
+      "description": "DSM13 assembly for Bacillus licheniformis DSM 13",
+      "assembly level": "complete",
+      "INSDC accession": "GCA_029857595",
+      "BV-BRC accession": "1402.734",
+      "IMG accession": "8119733545",
+      "NCBI tax ID": 1402,
+      "score": 98.34
+     },
+     {
+      "@ref": 124043,
+      "description": "ASM3447892v1 assembly for Bacillus licheniformis ATCC 14580",
+      "assembly level": "complete",
+      "INSDC accession": "GCA_034478925",
+      "BV-BRC accession": "1402.829",
+      "NCBI tax ID": 1402,
+      "score": 98.53
+     },
+     {
+      "@ref": 124043,
+      "description": "ASM3050147v1 assembly for Bacillus licheniformis ATCC 14580",
+      "assembly level": "contig",
+      "INSDC accession": "GCA_030501475",
+      "BV-BRC accession": "1402.765",
+      "IMG accession": "8119728997",
+      "NCBI tax ID": 1402,
+      "score": 69.6
+     },
+     {
+      "@ref": 124043,
+      "description": "ASM62040849v1 assembly for Bacillus licheniformis DSM 13",
+      "assembly level": "contig",
+      "INSDC accession": "GCA_062040849",
+      "NCBI tax ID": 1402,
+      "score": 72.1
+     },
+     {
+      "@ref": 124043,
+      "description": "ASM5353849v1 assembly for Bacillus licheniformis ATCC 14580",
+      "assembly level": "scaffold",
+      "INSDC accession": "GCA_053538495",
+      "NCBI tax ID": 1402,
+      "score": 0
+     }
+    ],
+    "16S sequences": [
+     {
+      "@ref": 20218,
+      "description": "Bacillus licheniformis gene for 16S rRNA, partial sequence, strain: NBRC 12200",
+      "accession": "AB680255",
+      "length": 1475,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 20218,
+      "description": "Bacillus licheniformis strain bnj_pkc_38 16S ribosomal RNA gene, partial sequence",
+      "accession": "AY940677",
+      "length": 605,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 20218,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence",
+      "accession": "GQ911552",
+      "length": 805,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 20218,
+      "description": "B.licheniformis gene for 16S rRNA",
+      "accession": "X68416",
+      "length": 1552,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 67770,
+      "description": "B.licheniformis 16S ribosomal RNA",
+      "accession": "X60623",
+      "length": 1429,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis gene for 16S rRNA, partial sequence.",
+      "accession": "AB006929",
+      "length": 276,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis partial 16S rRNA gene, strain LMG 12363",
+      "accession": "AJ582728",
+      "length": 325,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis DSM 13 = ATCC 14580 partial 16S rRNA gene, strain JC663",
+      "accession": "LR594217",
+      "length": 1413,
+      "database": "nuccore",
+      "NCBI tax ID": 279010
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis DSM 13 = ATCC 14580 partial 16S rRNA gene, strain JC411, isolate B9",
+      "accession": "LT992037",
+      "length": 601,
+      "database": "nuccore",
+      "NCBI tax ID": 279010
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "MT276852",
+      "length": 1404,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "MT276896",
+      "length": 1024,
+      "database": "nuccore",
+      "NCBI tax ID": 33018
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "ON556595",
+      "length": 687,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "ON597434",
+      "length": 1454,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580(T) 16S ribosomal RNA gene, partial sequence.",
+      "accession": "ON795916",
+      "length": 1396,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "ON795919",
+      "length": 1369,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "OR420118",
+      "length": 1401,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain BCRC11702 16S ribosomal RNA gene, partial sequence.",
+      "accession": "OR462026",
+      "length": 698,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain BCRC11702 16S ribosomal RNA gene, partial sequence.",
+      "accession": "OR462032",
+      "length": 897,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain DSM 13 16S ribosomal RNA gene, partial sequence.",
+      "accession": "KX785171",
+      "length": 1545,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain DSM 13 16S ribosomal RNA gene, partial sequence.",
+      "accession": "KY174334",
+      "length": 1393,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain DSM 13 16S ribosomal RNA gene, partial sequence.",
+      "accession": "MH064351",
+      "length": 743,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain DSM 13 16S ribosomal RNA gene, partial sequence.",
+      "accession": "KT921323",
+      "length": 792,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain DSM 13 16S ribosomal RNA gene, partial sequence.",
+      "accession": "MN396732",
+      "length": 1469,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "MF461332",
+      "length": 1000,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580(T) 16S ribosomal RNA gene, partial sequence.",
+      "accession": "KY328838",
+      "length": 1276,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "PQ774804",
+      "length": 919,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "KY034369",
+      "length": 1343,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain ATCC 14580 16S ribosomal RNA gene, partial sequence.",
+      "accession": "PQ835932",
+      "length": 1184,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain NBRC 12200 16S ribosomal RNA gene, partial sequence.",
+      "accession": "MK280728",
+      "length": 678,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain BCRC 11702 16S ribosomal RNA gene, partial sequence.",
+      "accession": "MH064352",
+      "length": 730,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     },
+     {
+      "@ref": 124043,
+      "description": "Bacillus licheniformis strain BCRC 11702 16S ribosomal RNA gene, partial sequence.",
+      "accession": "EF433410",
+      "length": 1468,
+      "database": "nuccore",
+      "NCBI tax ID": 1402
+     }
+    ],
+    "GC content": [
+     {
+      "@ref": 2020,
+      "GC-content": "46.4",
+      "method": "thermal denaturation, midpoint method (Tm)"
+     },
+     {
+      "@ref": 2020,
+      "GC-content": "44.7",
+      "method": "Buoyant density centrifugation (BD)"
+     },
+     {
+      "@ref": 67770,
+      "GC-content": "46.5",
+      "method": "thermal denaturation, midpoint method (Tm)"
+     }
+    ]
+   }
+  },
+  "688": {
+   "General": {
+    "@ref": 927,
+    "BacDive-ID": 688,
+    "DSM-Number": 1969,
+    "keywords": [
+     "genome sequence",
+     "Bacteria"
+    ],
+    "description": "Bacillus licheniformis DSM 1969 is a bacterium that was isolated from soil.",
+    "NCBI tax id": {
+     "NCBI tax id": 1402,
+     "Matching level": "species"
+    },
+    "strain history": {
+     "@ref": 927,
+     "history": "DSMZ <- ATCC <- Lever Bros"
+    },
+    "doi": "10.13145/bacdive688.20261215.12"
+   },
+   "Name and taxonomic classification": {
+    "LPSN": {
+     "@ref": 20215,
+     "description": "domain/bacteria",
+     "keyword": "phylum/bacillota",
+     "domain": "Bacteria",
+     "phylum": "Bacillota",
+     "class": "Bacilli",
+     "order": "Caryophanales",
+     "family": "Bacillaceae",
+     "genus": "Bacillus",
+     "species": "Bacillus licheniformis",
+     "full scientific name": "<I>Bacillus</I> <I>licheniformis</I> (Weigmann 1898) Chester 1901 (Approved Lists 1980)",
+     "synonyms": {
+      "@ref": 20215,
+      "synonym": "Clostridium licheniforme"
+     }
+    },
+    "@ref": 927,
+    "domain": "Bacteria",
+    "phylum": "Bacillota",
+    "class": "Bacilli",
+    "order": "Caryophanales",
+    "family": "Bacillaceae",
+    "genus": "Bacillus",
+    "species": "Bacillus licheniformis",
+    "full scientific name": "<I>Bacillus</I> <I>licheniformis</I> (Weigmann 1898) Chester 1901 (Approved Lists 1980)",
+    "type strain": "no"
+   },
+   "Culture and growth conditions": {
+    "culture medium": {
+     "@ref": 927,
+     "name": "NUTRIENT AGAR (DSMZ Medium 1)",
+     "growth": "yes",
+     "link": "https://mediadive.dsmz.de/medium/1",
+     "composition": "Name: NUTRIENT AGAR (DSMZ Medium 1)\nComposition:\nAgar 15.0 g/l\nPeptone 5.0 g/l\nMeat extract 3.0 g/l\nDistilled water"
+    },
+    "culture temp": {
+     "@ref": 927,
+     "growth": "positive",
+     "type": "growth",
+     "temperature": "37"
+    }
+   },
+   "Sequence information": {
+    "Genome sequences": {
+     "@ref": 124043,
+     "description": "DSM1969 assembly for Bacillus licheniformis DSM 1969",
+     "assembly level": "complete",
+     "INSDC accession": "GCA_029857495",
+     "BV-BRC accession": "1402.729",
+     "NCBI tax ID": 1402,
+     "score": 46.77
+    }
+   }
+  },
+  "623": {
+   "General": {
+    "@ref": 1702,
+    "BacDive-ID": 623,
+    "DSM-Number": 4490,
+    "keywords": [
+     "genome sequence",
+     "Bacteria"
+    ],
+    "description": "Bacillus cereus O is a bacterium of the family Bacillaceae.",
+    "NCBI tax id": {
+     "NCBI tax id": 1396,
+     "Matching level": "species"
+    },
+    "strain history": {
+     "@ref": 1702,
+     "history": "DSMZ <- ATCC <- FDA, strain PCI 213 (<I>Bacillus mycoides</I>)"
+    },
+    "doi": "10.13145/bacdive623.20261215.12"
+   },
+   "Name and taxonomic classification": {
+    "LPSN": {
+     "@ref": 20215,
+     "description": "domain/bacteria",
+     "keyword": "phylum/bacillota",
+     "domain": "Bacteria",
+     "phylum": "Bacillota",
+     "class": "Bacilli",
+     "order": "Caryophanales",
+     "family": "Bacillaceae",
+     "genus": "Bacillus",
+     "species": "Bacillus cereus",
+     "full scientific name": "<I>Bacillus</I> <I>cereus</I> Frankland and Frankland 1887 (Approved Lists 1980)"
+    },
+    "@ref": 1702,
+    "domain": "Bacteria",
+    "phylum": "Bacillota",
+    "class": "Bacilli",
+    "order": "Caryophanales",
+    "family": "Bacillaceae",
+    "genus": "Bacillus",
+    "species": "Bacillus cereus",
+    "full scientific name": "<I>Bacillus</I> <I>cereus</I> Frankland and Frankland 1887 (Approved Lists 1980)",
+    "strain designation": "O",
+    "type strain": "no"
+   },
+   "Culture and growth conditions": {},
+   "Sequence information": {
+    "Genome sequences": {
+     "@ref": 66792,
+     "description": "DSM 4490 assembly for Bacillus cereus",
+     "assembly level": "contig",
+     "INSDC accession": "GCA_918185565",
+     "BV-BRC accession": "1396.3800",
+     "NCBI tax ID": 1396,
+     "score": 0
+    }
+   }
+  }
+ }
+}

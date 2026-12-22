@@ -1,0 +1,61 @@
+{
+ "status": 200,
+ "count": 5,
+ "data": [
+  {
+   "id": 1,
+   "name": "NUTRIENT AGAR",
+   "complex_medium": 1,
+   "source": "DSMZ",
+   "link": "https://www.dsmz.de/microorganisms/medium/pdf/DSMZ_Medium1.pdf",
+   "min_pH": 7,
+   "max_pH": 7,
+   "reference": null,
+   "description": null
+  },
+  {
+   "id": "1a",
+   "name": "REACTIVATION WITH LIQUID MEDIUM 1",
+   "complex_medium": 1,
+   "source": "DSMZ",
+   "link": "https://www.dsmz.de/microorganisms/medium/pdf/DSMZ_Medium1a.pdf",
+   "min_pH": 7,
+   "max_pH": 7,
+   "reference": null,
+   "description": null
+  },
+  {
+   "id": "1c",
+   "name": "Nutrient bromothymol blue agar NBTA",
+   "complex_medium": 1,
+   "source": "DSMZ",
+   "link": null,
+   "min_pH": null,
+   "max_pH": null,
+   "reference": "doi.org/10.1099/00221287-121-2-303",
+   "description": "Nutrient agar with bromothymol blue to differtiate phase I and II variants (distinct physiological states in vitro) among Xenorhabdus strains."
+  },
+  {
+   "id": 2,
+   "name": "BACILLUS PASTEURII MEDIUM",
+   "complex_medium": 1,
+   "source": "DSMZ",
+   "link": "https://www.dsmz.de/microorganisms/medium/pdf/DSMZ_Medium2.pdf",
+   "min_pH": null,
+   "max_pH": null,
+   "reference": null,
+   "description": null
+  },
+  {
+   "id": 3,
+   "name": "AZOTOBACTER MEDIUM",
+   "complex_medium": 0,
+   "source": "DSMZ",
+   "link": "https://www.dsmz.de/microorganisms/medium/pdf/DSMZ_Medium3.pdf",
+   "min_pH": 7.3,
+   "max_pH": 7.3,
+   "reference": null,
+   "description": null
+  }
+ ]
+}
