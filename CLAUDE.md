@@ -63,6 +63,12 @@ so flag it rather than work around it.
    rumen fluid and similar cannot be mapped to a metabolic model. They are
    filtered out at dataset construction with a recorded reason, never
    substituted with a guess.
+6. **No phylogenetic leakage.** Any split is genus-aware: a genus that appears
+   in one side never appears in the other. Every result is reported alongside
+   the distance from each test taxon to the nearest taxon with a known medium,
+   and broken down by that distance. A number without it is not interpretable
+   — on the nearest published benchmark, random splits inflated accuracy by
+   about 20 points over genus-aware ones.
 
 ## Gotchas
 

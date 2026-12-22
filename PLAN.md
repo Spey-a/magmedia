@@ -7,6 +7,39 @@ Status: not started. Update the checkboxes as things land.
 Given a MAG-quality genome of an organism, can we predict the defined medium on
 which it was actually cultured — better than a taxonomy-blind baseline?
 
+## Prior art
+
+Searched 2026-12-22. **No existing MAG→medium benchmark was found**, so this
+one has to be built. The two closest resources are both 16S-based and neither
+predicts ingredients.
+
+**DSNI** — Recommending Bacterial Cultivation Conditions from 16S rRNA,
+arXiv:2610.28310v1, 20 Oct 2026. DOI 10.48550/arXiv.2610.28310.
+65,023 strains, 2,156 genera, 11,847 species, curated from DSMZ and NCBI.
+Input is 16S only; the target is one of **42 whole-medium categories** plus
+temperature, pH and oxygen class. Wrong shape for us on three counts: no
+genomes (only ~14% of their strains have a matching assembly, and MAGs are
+never mentioned), medium as a categorical label rather than a composition, and
+when a strain has several valid media they keep only the first-listed one.
+Nothing ingredient-level, and no auxotrophy metric anywhere.
+
+**KOMODO / GROWREC** — Oberhardt et al. 2015, *Nat Commun* 6:8493.
+DOI 10.1038/ncomms9493. 18,049 strains, 20,824 strain–media pairings,
+components decomposed to Model SEED names — *these three counts come from a
+secondary summary, not from the paper itself; check them before citing.*
+GROWREC is its predictor: majority
+vote among phylogenetically nearest neighbours. Reported 83% accuracy under
+*random* splits; re-run by DSNI under genus-level splits it gets 46.3%.
+
+Two things from DSNI are worth more than the papers themselves, and both are
+adopted below: a phylogenetic-neighbour baseline is the honest control, not a
+frequency baseline, and splits must be genus-aware (see rule 6 in CLAUDE.md).
+
+Neither resource overlaps our data sources — DSNI draws on DSMZ and NCBI
+directly and never cites BacDive or MediaDive, so its label space is DSMZ
+medium *names*, not MediaDive molecular compositions. Our ingredient-level
+question is unoccupied.
+
 ## Success criteria, decided in advance
 
 Stated now so they cannot be moved later.
@@ -16,8 +49,14 @@ Stated now so they cannot be moved later.
 - **Secondary**: auxotrophy recall — of the supplements present in the recipe
   *because* the organism cannot synthesise the compound, how many do we call?
   This is where a metabolic model should beat a lookup table.
-- **Control**: the same metrics on shuffled genome→medium pairings, and on a
-  "most common medium" baseline. The pipeline must beat both.
+- **Control**: the same metrics on (a) a **phylogenetic-neighbour baseline** in
+  the spirit of GROWREC — predict the medium of the nearest taxon with a known
+  medium, with the neighbour taken from outside the test taxon's genus — and
+  (b) shuffled genome→medium pairings. The pipeline must beat both.
+  The neighbour baseline replaces the "most common medium" baseline it is
+  strictly harder than: a metabolic model must beat "what does its relative
+  grow on", or the genome contributed nothing that taxonomy did not already
+  give us.
 
 A result worth continuing on: primary F1 clearly above both controls on at
 least one coherent subgroup (e.g. aerobic heterotrophs). A flat result across
@@ -49,7 +88,9 @@ all taxa that matches the controls means stop.
 
 - Semi-defined media: include with the undefined components masked, or exclude?
   Decide at step 2 with the numbers in hand, write the decision here.
-- Is there an existing MAG→medium benchmark we should be comparing against
-  rather than building? Half a day of searching before step 1 is cheap.
+- ~~Is there an existing MAG→medium benchmark we should be comparing against
+  rather than building?~~ **Answered 2026-12-22: no.** See "Prior art" above.
+  Build it. The nearest resources are 16S→medium-category, not
+  genome→ingredient.
 - Anaerobes: the medium often encodes redox and gas phase, which no metabolic
   model captures. Possibly a separate subgroup with its own metric.
