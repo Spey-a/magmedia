@@ -53,7 +53,10 @@ so flag it rather than work around it.
    pipeline or the baselines use data that exists for a test taxon only
    because it is a cultured type strain — its 16S sequence, its closed genome,
    published phenotype tables about it. Everything used must be recoverable
-   from the MAG itself.
+   from the MAG itself. The restriction is on the **test taxon only**. The
+   reference side of the neighbour baseline — the cultured taxa with known
+   media that are looked up against — is necessarily made of cultured strains,
+   and that is fine; without it there is no lookup table at all.
 2. **Predictions are frozen before comparison.** Predictions are written to
    `data/processed/predictions/` with a timestamp. Metric code reads them; it
    never triggers a re-prediction. If a prediction needs changing, it is a new
