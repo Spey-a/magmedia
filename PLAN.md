@@ -31,6 +31,16 @@ GROWREC is its predictor: majority
 vote among phylogenetically nearest neighbours. Reported 83% accuracy under
 *random* splits; re-run by DSNI under genus-level splits it gets 46.3%.
 
+**Why 16S-based methods do not transfer to our problem.** Both DSNI and
+GROWREC need a 16S sequence, and 16S is frequently missing or mis-binned in
+MAGs even at high completeness: rRNA genes are conserved and repetitive, so
+they collapse in assembly and bin by coverage rather than by genome of origin.
+Completeness does not warn you about it, because the usual estimators score
+single-copy marker proteins and ignore rRNA entirely. So the methods that
+currently do best on cultivation prediction are unavailable on exactly the
+organisms the problem is about — uncultured ones known only from a MAG. That
+is an argument for a genome-based approach, not merely a difference from it.
+
 Two things from DSNI are worth more than the papers themselves, and both are
 adopted below: a phylogenetic-neighbour baseline is the honest control, not a
 frequency baseline, and splits must be genus-aware (see rule 6 in CLAUDE.md).
@@ -53,6 +63,9 @@ Stated now so they cannot be moved later.
   the spirit of GROWREC — predict the medium of the nearest taxon with a known
   medium, with the neighbour taken from outside the test taxon's genus — and
   (b) shuffled genome→medium pairings. The pipeline must beat both.
+  The test taxon is placed with **GTDB-Tk's marker proteins, never with 16S**,
+  because the baseline has to be runnable on a MAG, where 16S is often absent
+  or mis-binned (see "Prior art").
   The neighbour baseline replaces the "most common medium" baseline it is
   strictly harder than: a metabolic model must beat "what does its relative
   grow on", or the genome contributed nothing that taxonomy did not already

@@ -49,7 +49,11 @@ so flag it rather than work around it.
 
 1. **Never evaluate on complete genomes.** The benchmark runs on genomes that
    have been degraded to simulate MAG completeness (75–92%) and contamination.
-   A result on a closed genome is not a result.
+   A result on a closed genome is not a result. Nor may any part of the
+   pipeline or the baselines use data that exists for a test taxon only
+   because it is a cultured type strain — its 16S sequence, its closed genome,
+   published phenotype tables about it. Everything used must be recoverable
+   from the MAG itself.
 2. **Predictions are frozen before comparison.** Predictions are written to
    `data/processed/predictions/` with a timestamp. Metric code reads them; it
    never triggers a re-prediction. If a prediction needs changing, it is a new
