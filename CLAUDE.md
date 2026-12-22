@@ -86,8 +86,10 @@ so flag it rather than work around it.
 ## Working style
 
 - Small commits, one idea each. Run `pytest` before committing.
-- Commit and push without being asked, once a task is finished and `pytest` is
-  green. Do not wait for permission each time.
+- Commit and push without being asked, once a task is finished, `pytest` is
+  green and no scientific rule is in the way. Do not wait for permission each
+  time. A broken scientific rule, or something in PLAN.md that turns out to be
+  wrong or impossible, means stop and flag it — never commit around it.
 - Split the work into several commits when the changes belong to different
   ideas, rather than one commit covering all of them.
 - Always show in the reply what was changed — which files, and what the change
