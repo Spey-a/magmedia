@@ -86,6 +86,12 @@ so flag it rather than work around it.
 ## Working style
 
 - Small commits, one idea each. Run `pytest` before committing.
+- Commit and push without being asked, once a task is finished and `pytest` is
+  green. Do not wait for permission each time.
+- Split the work into several commits when the changes belong to different
+  ideas, rather than one commit covering all of them.
+- Always show in the reply what was changed — which files, and what the change
+  says — so that it can be read without running `git diff`.
 - When a result looks good, that is the moment to be suspicious: check the
   negative control and the identifier joins before telling me it worked.
 - If something in PLAN.md turns out to be wrong or impossible, say so and stop.
