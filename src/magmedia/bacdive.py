@@ -9,9 +9,12 @@ Strain to medium links come from here, never from MediaDive -- see CLAUDE.md.
 
 from __future__ import annotations
 
+import gzip
+import json
 import logging
 import re
 from collections.abc import Iterator, Sequence
+from pathlib import Path
 from typing import Any
 
 from magmedia.fetch import CachedSession
@@ -73,6 +76,23 @@ class BacDiveClient:
             for record in records.values():
                 if isinstance(record, dict):
                     yield record
+
+
+def iter_cached_records(cache_dir: Path) -> Iterator[dict]:
+    """Yield every BacDive record already in the raw cache. No network.
+
+    Lets a later step re-read fields that step 1 did not flatten, without
+    re-fetching 104,316 records.
+    """
+    for path in sorted(Path(cache_dir).glob("*.json.gz")):
+        with gzip.open(path, "rt", encoding="utf-8") as fh:
+            payload = json.load(fh)
+        results = payload.get("results") if isinstance(payload, dict) else None
+        if not isinstance(results, dict):
+            continue
+        for record in results.values():
+            if isinstance(record, dict):
+                yield record
 
 
 def _as_list(value: Any) -> list[dict]:
