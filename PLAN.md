@@ -84,6 +84,17 @@ all taxa that matches the controls means stop.
 - [ ] **7. Evaluate.** Metrics plus both controls, broken down by completeness,
       by phylum, and by oxygen requirement.
 
+## Decisions
+
+**Bergey's Manual (2026-12-22).** *Bergey's Manual of Systematics of Archaea
+and Bacteria* is used for **curation and per-taxon error analysis** — oxygen
+requirement, redox, documented substrates, and whether a supplement in a
+recipe corresponds to a real auxotrophy — and **not as a data source**. It is
+paywalled prose, mostly at genus level, and the structured equivalent of what
+we would mine from it already exists in BacDive and MediaDive. Anything taken
+from it is entered per taxon with a citation, so that a later reader can see
+which judgement came from the manual and which came from the pipeline.
+
 ## Open questions
 
 - Semi-defined media: include with the undefined components masked, or exclude?
