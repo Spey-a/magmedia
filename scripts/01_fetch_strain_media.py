@@ -19,6 +19,7 @@ from pathlib import Path
 import pandas as pd
 
 from magmedia.bacdive import HIGHEST_KNOWN_ID, BacDiveClient, strain_media_rows
+from magmedia.checks import EmptyExtraction, assert_extracted, assert_non_empty
 from magmedia.fetch import CachedSession, FetchError
 from magmedia.mediadive import MediaDiveClient
 
@@ -46,7 +47,30 @@ def fetch_bacdive(session: CachedSession, start: int, stop: int) -> pd.DataFrame
         if strains % 5000 == 0:
             print(f"  ... {strains} strains, {len(rows)} rows")
     print(f"  {strains} strain records, {len(rows)} strain-medium rows")
-    return pd.DataFrame(rows)
+    frame = pd.DataFrame(rows)
+
+    # Rule 7: a guessed field name looks exactly like absent data from here.
+    assert_non_empty(frame, context="BacDive strain-medium rows")
+    counts = assert_extracted(
+        frame,
+        [
+            "bacdive_id",
+            "domain",
+            "phylum",
+            "genus",
+            "species",
+            "type_strain",
+            "medium_name",
+            "medium_link",
+            "mediadive_id",
+            "growth",
+            "genome_accessions",
+            "accessions_16s",
+        ],
+        context="BacDive extraction",
+    )
+    print("  non-empty per column: " + ", ".join(f"{k}={v:,}" for k, v in counts.items()))
+    return frame
 
 
 def fetch_mediadive(session: CachedSession, medium_ids: list[str]) -> tuple:
@@ -56,9 +80,13 @@ def fetch_mediadive(session: CachedSession, medium_ids: list[str]) -> tuple:
     if "id" in media:
         media["id"] = media["id"].astype(str)
     print(f"  {len(media)} media in MediaDive")
+    assert_non_empty(media, context="MediaDive media list")
+    assert_extracted(media, ["id", "name", "complex_medium"], context="MediaDive media list")
 
     ingredients = pd.DataFrame(client.list_ingredients())
     print(f"  {len(ingredients)} ingredients in MediaDive")
+    assert_non_empty(ingredients, context="MediaDive ingredients")
+    assert_extracted(ingredients, ["id", "name"], context="MediaDive ingredients")
 
     comp_rows: list[dict] = []
     without: list[str] = []
@@ -72,6 +100,17 @@ def fetch_mediadive(session: CachedSession, medium_ids: list[str]) -> tuple:
         if n % 250 == 0:
             print(f"  ... compositions for {n}/{len(medium_ids)} media")
     composition = pd.DataFrame(comp_rows)
+    assert_non_empty(composition, context="MediaDive compositions")
+    assert_extracted(
+        composition,
+        ["medium_id", "name", "g_l", "mmol_l"],
+        context="MediaDive compositions",
+        allowed_empty={
+            # Not every ingredient has a molar mass recorded, so mmol_l can be
+            # blank throughout a small slice; it is not blank over the full run.
+            "mmol_l": "MediaDive leaves mmol/l null for ingredients with no molar mass",
+        },
+    )
     print(
         f"  {len(composition)} composition rows for "
         f"{len(medium_ids) - len(without)} media; {len(without)} media have none"
@@ -138,6 +177,9 @@ def main() -> int:
         media, ingredients, composition, no_composition = fetch_mediadive(session, medium_ids)
     except FetchError as exc:
         print(f"\nABORTED: {exc}")
+        return 1
+    except EmptyExtraction as exc:
+        print(f"\nABORTED, nothing extracted: {exc}")
         return 1
 
     strain_media.to_parquet(INTERIM / "strain_media.parquet", index=False)

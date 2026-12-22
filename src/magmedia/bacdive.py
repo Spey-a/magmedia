@@ -95,7 +95,11 @@ def mediadive_id(link: str | None) -> str | None:
 
 
 def taxonomy(record: dict) -> dict:
-    """Taxonomic ranks for a record, with None where BacDive gives nothing."""
+    """Taxonomic ranks for a record, with None where BacDive gives nothing.
+
+    A rank may be None for a record that is not classified that far down.
+    A rank that is None for every record means the field name is wrong.
+    """
     block = record.get("Name and taxonomic classification") or {}
     if not isinstance(block, dict):
         block = {}
@@ -107,7 +111,12 @@ def taxonomy(record: dict) -> dict:
 
 
 def accessions(record: dict) -> dict:
-    """Sequence accessions, for later matching against GTDB."""
+    """Sequence accessions, for later matching against GTDB.
+
+    Empty for a single record is normal: most BacDive strains have no
+    sequenced genome. Empty across a whole run is not, and rule 7 says the
+    caller must check that -- see :func:`magmedia.checks.assert_extracted`.
+    """
     block = record.get("Sequence information") or {}
     if not isinstance(block, dict):
         block = {}
