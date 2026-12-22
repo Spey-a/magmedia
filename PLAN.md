@@ -71,6 +71,15 @@ Stated now so they cannot be moved later.
   grow on", or the genome contributed nothing that taxonomy did not already
   give us.
 
+**Strains with several valid media.** 28.6% of the strains that link to a
+MediaDive medium link to more than one (mean 1.36, max 7; counting every named
+medium it is 2.14 and max 20). All of them are kept. DSNI keeps only the
+first-listed medium per strain; we do not, because a strain that grows on
+three media has three correct answers and scoring against one of them
+penalises a correct prediction. A prediction counts as a hit if it matches
+*any* of the strain's known media, and the primary metric is computed against
+the best-matching one.
+
 A result worth continuing on: primary F1 clearly above both controls on at
 least one coherent subgroup (e.g. aerobic heterotrophs). A flat result across
 all taxa that matches the controls means stop.
@@ -109,6 +118,17 @@ from it is entered per taxon with a citation, so that a later reader can see
 which judgement came from the manual and which came from the pipeline.
 
 ## Open questions
+
+- Should the primary metric be computed against the **intersection** of the
+  ingredients common to every medium a strain grows on, rather than against
+  the best-matching single recipe? Recipes carry ingredients by tradition and
+  convenience as much as by requirement — a compound is in a medium because
+  the medium it was derived from had it, or because it is cheap and harmless —
+  so the intersection across several media that all support growth is probably
+  closer to what the organism actually needs than any one recipe is. Against
+  it: the intersection is only defined for the 28.6% of strains with more than
+  one medium, and it may erode to almost nothing for strains whose media
+  differ a lot. Decide before step 7, and report both if it is cheap to.
 
 - Semi-defined media: include with the undefined components masked, or exclude?
   Decide at step 2 with the numbers in hand, write the decision here.
