@@ -87,8 +87,14 @@ all taxa that matches the controls means stop.
 ## Steps
 
 - [ ] **1. Dataset.** Pull strain→medium links from BacDive, recipes from
-      MediaDive, match strains to genomes in GTDB. Target 25–30 taxa after
-      filtering; accept 15 if that is what survives.
+      MediaDive, match strains to genomes in GTDB. **614 strains qualify**
+      (non-complex medium, genome accession present). Run a **pilot on 30** to
+      get the pipeline working end to end, then **the full 614**. The pilot is
+      for plumbing only: genus-aware splits, and breakdowns by phylum and by
+      oxygen requirement, carry no weight at 30 taxa — a subgroup becomes a
+      handful of genomes and any difference between subgroups is noise. Those
+      are the analyses the benchmark exists to produce, so the real run is the
+      full set.
 - [ ] **2. Filter.** Defined and semi-defined media only. Record every
       exclusion with its reason in `data/processed/exclusions.csv`.
 - [ ] **3. Degrade.** Subsample each genome to 75–92% completeness with
@@ -117,18 +123,47 @@ we would mine from it already exists in BacDive and MediaDive. Anything taken
 from it is entered per taxon with a citation, so that a later reader can see
 which judgement came from the manual and which came from the pipeline.
 
+**Taxonomy comes from GTDB-Tk (2026-12-22).** Every taxonomic rank used for
+grouping, splitting or reporting is taken from GTDB-Tk run on the genome, not
+from BacDive's own taxonomy fields. BacDive carries two nomenclatures at once
+— `Pseudomonadota` (14,546 rows) beside `Proteobacteria` (145),
+`Actinomycetota` (13,207) beside `Actinobacteria` (128), `Bacillota` (7,849)
+beside `Firmicutes` (35), `Bacteroidota` (2,040) beside `Bacteroidetes` (11) —
+and a phylum breakdown over that field silently counts one phylum twice.
+Taking the rank from GTDB-Tk dissolves the problem instead of patching it: no
+synonym table to maintain, one authority, and the same placement the
+neighbour baseline already uses. It also keeps rule 1, since GTDB-Tk runs on
+the MAG.
+
+**The six media BacDive links to that MediaDive does not hold (2026-12-22).**
+Medium ids 1672, 1674, 1676, 1679, 1693 and 1732 are referenced by BacDive
+strains but 404 on both `/medium/{id}` and `/medium-composition/{id}`. All six
+are DSMZ cyanobacteria media. Read from the DSMZ PDFs by hand:
+
+| id | medium | verdict | strains |
+|----|--------|---------|---------|
+| 1672 | Cyanobacteria Medium BA- | defined | 4 |
+| 1674 | Cyanobacteria Medium BG11- Cu | defined | 1 |
+| 1676 | Cyanobacteria Medium ASN3 - | defined | 3 |
+| 1679 | Cyanobacteria Medium 2xASN3 | defined | 1 |
+| 1693 | Cyanobacteria Medium ES | **complex** — 30 ml/l soil extract | 2 |
+| 1732 | Z Medium for Cyanobacteria | defined | 3 |
+
+Five defined, one complex, so 12 strains are recoverable here and 2 are not.
+Note that BA- and ASN3- carry no nitrogen source at all: they are for
+diazotrophs, and a minimal-medium prediction that insists on one will be
+wrong about them for a reason that is not a modelling failure.
+
 ## Open questions
 
-- Should the primary metric be computed against the **intersection** of the
-  ingredients common to every medium a strain grows on, rather than against
-  the best-matching single recipe? Recipes carry ingredients by tradition and
-  convenience as much as by requirement — a compound is in a medium because
-  the medium it was derived from had it, or because it is cheap and harmless —
-  so the intersection across several media that all support growth is probably
-  closer to what the organism actually needs than any one recipe is. Against
-  it: the intersection is only defined for the 28.6% of strains with more than
-  one medium, and it may erode to almost nothing for strains whose media
-  differ a lot. Decide before step 7, and report both if it is cheap to.
+- ~~Should the primary metric be computed against the **intersection** of the
+  ingredients common to every medium a strain grows on?~~ **Dropped
+  2026-12-22.** The argument stands — recipes carry ingredients by tradition
+  and convenience, so an intersection would sit closer to the organism's real
+  requirements than any one recipe — but it has nothing to work on here: only
+  **1.9%** of the qualifying strains (25 of 1,347) have more than one
+  non-complex medium. Hit-if-it-matches-any stays, since that costs nothing
+  and is right whenever a strain does have several.
 
 - Semi-defined media: include with the undefined components masked, or exclude?
   Decide at step 2 with the numbers in hand, write the decision here.
